@@ -1,6 +1,6 @@
 """Scaffold a new short and register it.
 
-usage: python3 scripts/new_short.py <name> [--theme light|dark]
+usage: python3 scripts/new_short.py <name> [--theme light|dark|pastel]
 
 Creates src/shorts/<name>/{Short.tsx, clips.json} from templates/short/ and adds it
 to src/shorts/index.ts. Composition id = "Short" + PascalCase(name).
@@ -12,6 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 name = sys.argv[1]
 theme = sys.argv[sys.argv.index("--theme") + 1] if "--theme" in sys.argv else "dark"
+if theme not in ("light", "dark", "pastel"):
+    raise SystemExit("--theme must be light, dark or pastel")
 if not re.fullmatch(r"[a-z][a-z0-9-]*", name):
     raise SystemExit("name: lowercase letters, digits, dashes (e.g. slow-apps-feel-fast)")
 pascal = "".join(p.capitalize() for p in name.split("-"))

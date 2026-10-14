@@ -69,3 +69,13 @@ The user's direction for shorts after the first one:
 - **Motion:** every beat is its own 3D *world* the camera travels through (dolly, orbit, crane, fly-through, whip-pans), built from crisp SVG line art (`src/lib/world.tsx`), not cards popping on a flat page.
 
 Same type system, same captions/emphasis grammar, same speaker card with the head cut-out.
+
+## The "pastel worlds" variant (examples/token-pricing)
+
+The dark worlds motion with a light, Cursor-like palette (cursor.com: warm off-white, warm ink, impressionist pastel light behind floating app windows):
+- **Palette (`theme.pastel`):** paper `#f7f7f4`, ink `#26251e`, muted `#8a8678`, hairlines `rgba(38,37,30,0.10)`, Cursor orange `#f54e00` for markers, strikes and the one number that matters. Accents are deep pastels for strokes (`pastel.accents`) with matching soft fills (`pastel.soft`) for washes, bars and glows.
+- **Backdrop:** `PastelStage`, paper lit by soft painted radial light (lavender sky, blue, peach horizon, sage). Each world tints the wash toward its own soft accent, crossfading on flights.
+- **Type:** `display()` (Inter Tight **600**, tight tracking) instead of the 900 heavy, which keeps it calm and Cursor-like, mixed with the italic serif. Mono labels in muted ink.
+- **Objects:** Cursor-style app windows (`Win`: warm panel, grey traffic lights, centred file-name title), pill tags (`Tag`), soft-filled 3D blocks (`boxFaces(…, soft, accent, "#fdfcf8")`), wireframe line art in deep pastels.
+- **Motion:** identical to dark worlds: one continuous camera, a world per beat, whips/cranes/fly-throughs, a camera roll for a "flip", full-screen face windows hiding teleports.
+- **Sound:** FASTEDITOR pack (`fe-*.mp3`), chosen to match the content (cash register on money, clock tick on time, digital type on printing).

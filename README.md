@@ -2,9 +2,9 @@
 
 Turn one long-form talking-head video into edited vertical shorts with Claude Code. The edits are written as code with [Remotion](https://www.remotion.dev) (React → video): word-synced kinetic type, a speaker card with the head cut out, full-screen punch-ins, captions, 3D camera "worlds", sound design.
 
-| light reference style | dark worlds style |
-|---|---|
-| `examples/streaming/preview.mp4` | `examples/agent/preview.mp4` |
+| light reference style | dark worlds style | pastel worlds style |
+|---|---|---|
+| `examples/streaming/preview.mp4` | `examples/agent/preview.mp4` | `examples/token-pricing/preview.mp4` |
 
 The look is modelled on `reference/reference.mp4` (breakdown in `reference/STYLE.md`).
 
@@ -40,7 +40,7 @@ Then paste the prompt from [`START-HERE.md`](START-HERE.md). Claude transcribes 
 
 | want to change | edit |
 |---|---|
-| colours, caption pill, speaker card, footage grade, grain, music level | `src/theme.ts` (presets `light` and `dark`; add your own) |
+| colours, caption pill, speaker card, footage grade, grain, music level | `src/theme.ts` (presets `light`, `dark` and `pastel`; add your own) |
 | fonts | `src/lib/fonts.ts` |
 | speaker card position, head pop-out height, face framing | `src/lib/Speaker.tsx` |
 | caption grouping/size | `src/lib/Captions.tsx` |

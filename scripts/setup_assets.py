@@ -6,10 +6,13 @@ Reads assets.config.json (copy assets.config.example.json and point it at your f
   { "sfx": { "whoosh.mp3": "~/Desktop/sounds/whoosh.mp3", ... },  "music": "~/Desktop/music-bed.mp3" }
 
 Shorts reference effects by the left-hand names via <Sfx src="whoosh.mp3" …/>.
+A source in another format (e.g. .wav) is transcoded with ffmpeg to the target's extension.
 Why not commit them: stock SFX licences (e.g. Mixkit) forbid redistributing the files themselves.
 """
 import json
 import shutil
+import subprocess
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -19,16 +22,37 @@ if not cfg_path.exists():
 cfg = json.load(open(cfg_path))
 dst = ROOT / "public" / "sfx"
 dst.mkdir(parents=True, exist_ok=True)
+SF_DATALESS = 0x40000000  # macOS: file evicted to iCloud ("Optimise Mac Storage")
+
+
+def materialise(p: Path):
+    """Download an iCloud-evicted file before reading it; plain reads don't always trigger it."""
+    if getattr(p.stat(), "st_flags", 0) & SF_DATALESS:
+        subprocess.run(["brctl", "download", str(p)], capture_output=True)
+        for _ in range(60):
+            if not p.stat().st_flags & SF_DATALESS:
+                break
+            time.sleep(1)
+
+
 missing = []
 for name, src in cfg.get("sfx", {}).items():
     p = Path(src).expanduser()
-    if p.exists():
-        shutil.copy(p, dst / name)
-    else:
+    if not p.exists():
         missing.append(f"{name} ← {src}")
+        continue
+    try:
+        materialise(p)
+        if p.suffix.lower() == Path(name).suffix.lower():
+            shutil.copy(p, dst / name)
+        else:
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p), "-ac", "2", "-ar", "44100", "-b:a", "192k", str(dst / name)],
+                           check=True, capture_output=True)
+    except (OSError, subprocess.CalledProcessError) as e:
+        missing.append(f"{name} ← {src} (could not read: {e.__class__.__name__})")
 music = cfg.get("music")
 if music and not Path(music).expanduser().exists():
     missing.append(f"music ← {music}")
-print(f"copied {len(cfg.get('sfx', {})) - len([m for m in missing if not m.startswith('music')])} effects into public/sfx/")
+print(f"copied {len(cfg.get('sfx', {})) - len([m for m in missing if not m.startswith('music ')])} effects into public/sfx/")
 for m in missing:
     print("  missing:", m)

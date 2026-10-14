@@ -3,7 +3,7 @@
  *
  * Built by scripts/new_short.py. Media + timings come from public/shorts/__NAME__/
  * (written by scripts/prep_short.py). Read .claude/skills/edit-short/SKILL.md before editing,
- * and look at examples/ for two complete edits (light reference style + dark worlds style).
+ * and look at examples/ for three complete edits (light reference, dark worlds, pastel worlds).
  */
 import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";

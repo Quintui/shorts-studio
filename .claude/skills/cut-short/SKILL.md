@@ -10,7 +10,7 @@ The cut decides whether the short feels professional. A clipped consonant or a h
 ## 1. Scaffold
 
 ```bash
-python3 scripts/new_short.py <name> --theme dark      # or light; name = lowercase-dashes
+python3 scripts/new_short.py <name> --theme dark      # or light / pastel; name = lowercase-dashes
 ```
 
 This creates `src/shorts/<name>/{Short.tsx, clips.json}`, registers the composition as `Short<PascalName>`, and writes placeholder data so the project still bundles.

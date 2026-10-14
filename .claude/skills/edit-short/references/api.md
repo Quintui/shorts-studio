@@ -13,7 +13,7 @@ FPS                                        // 30
 
 ## Theme (`theme.ts`)
 
-`light` (reference look) and `dark` (worlds look). Wrap the short in `<ThemeProvider value={THEME}>` and read it with `useTheme()`:
+`light` (reference look), `dark` (worlds look) and `pastel` (pastel worlds look; adds `pastel.soft.*` fill tints, `pastel.orange`, `pastel.paper`, `pastel.panel`). Wrap the short in `<ThemeProvider value={THEME}>` and read it with `useTheme()`:
 - `ink`, `muted`, `revealFrom`, `hairline`, `marker`
 - `accents.{violet, red, cyan, green, blue, amber}`
 - `chip`, `node`, `caption.{pill, full, y}`, `card`, `grade`, `grain`, `musicVolume`
@@ -58,6 +58,25 @@ Typical card entrance: `fly(frame, t, 12, { y: 520, r: 9, rx: -35, s: 0.75, o: 0
 
 `whoosh`, `whoosh-fast`, `whoosh-air`, `whoosh-cinematic`, `laser-swoosh`, `pop`, `pop-light`, `click`, `typing`, `impact-cinematic`, `riser-short`, `sparkle-whoosh` (all `.mp3`). Add more via `assets.config.json`.
 
+FASTEDITOR picks (pastel example): `fe-cut` (layout cuts), `fe-fly` / `fe-future` (camera flights), `fe-whip` / `fe-swish` (snaps), `fe-pop` / `fe-pop2` / `fe-bubble` (reveals, stacking), `fe-click` / `fe-select` (markers, equals), `fe-type` (printing), `fe-kaching` (money), `fe-tick` (time), `fe-sparkle` (hook), `fe-subdrop` / `fe-boom` (one big moment), `fe-riser` (into a roll), `fe-confirm`, `fe-snap`.
+
 ## 3D worlds (`lib/world.tsx`)
 
 See `worlds.md`.
+
+## Pastel worlds kit (`lib/pastel.tsx`)
+
+For `theme.pastel` shorts, on top of the world camera:
+
+| | |
+|---|---|
+| `display(size)` / `mono(size)` | Inter Tight 600 headline style / muted mono label style |
+| `<Win title w h? ghost?>` | Cursor-style app window; `ghost` = dashed placeholder before its word |
+| `<Tag color?>` | rounded pill label |
+| `<Glow view p color size>` | soft painted light (use `pastel.soft.*`) |
+| `<Dust view frame zMax?>` | warm specks for parallax |
+| `floor(o, x0, x1, z0, z1, step)` | faint grid segments for `<Lines>` |
+| `loop(c, rx, ry)` | marker-loop points for `<Path3 color={pastel.orange} progress>` |
+| `pop(frame, t0)`, `fadeOut`, `count(frame, t0, d, to)` | back-out pop-in, fade, count-up that lands on a spoken number |
+| `SNAP`, `GLIDE`, `FLIGHT`, `HOLD`, `backOut` | camera / motion easings |
+| `PastelStage` (in `kit.tsx`) | the painted-paper backdrop |

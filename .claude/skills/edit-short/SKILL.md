@@ -1,6 +1,6 @@
 ---
 name: edit-short
-description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the light reference style or the dark 3D "worlds" style, anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
+description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the light reference style, the dark 3D "worlds" style or the pastel 3D "worlds" style, anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
 ---
 
 # Edit a short
@@ -12,8 +12,9 @@ Before building, read:
 - the example closest to the requested style:
   - `examples/streaming/Short.tsx`: **light reference style** (grid paper, black type, chips, diagrams, UI mockups, red marker circles)
   - `examples/agent/Short.tsx`: **dark worlds style** (one continuous 3D camera through SVG worlds, one accent per world)
+  - `examples/token-pricing/Short.tsx`: **pastel worlds style** (the same camera on Cursor-like pastel paper, app windows, soft-filled blocks; kit in `src/lib/pastel.tsx`)
 - `references/api.md`: what the kit gives you
-- for the dark style, also `references/worlds.md`
+- for the dark or pastel style, also `references/worlds.md`
 
 ## 1. Storyboard first (write it in chat, short)
 

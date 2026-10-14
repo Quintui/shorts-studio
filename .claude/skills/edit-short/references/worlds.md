@@ -2,7 +2,7 @@
 
 The idea: the split-layout graphics area is a **window onto one continuous 3D space**. Each beat is a *world* placed somewhere in that space. A keyframed camera travels between worlds (dolly, orbit, crane, whip-pan, fly-through), and full-screen face windows hide any teleports. Everything is drawn as crisp SVG/HTML from a tiny projection engine. There's no WebGL, so it renders fast and stays sharp.
 
-See `examples/agent/Short.tsx` for a complete short built this way (6 worlds, ~35 s).
+See `examples/agent/Short.tsx` for a complete short built this way (6 worlds, ~35 s), and `examples/token-pricing/Short.tsx` for the same engine on the light pastel palette (7 worlds, ~58 s).
 
 ## Coordinates
 
@@ -52,6 +52,17 @@ Use `Billboard` for type, so the headline lives *in* the world and parallaxes. A
 - **Pipeline:** cards as billboards along x with animated SVG icons inside, and the camera `SNAP`-ing from card to card on each spoken name. Ghost (dashed, 30%) cards wait before their word, so a flight never lands on an empty world. Finally, pull back to reveal a bigger graph.
 - **Dust:** ~280 tiny points spread through the whole space give constant parallax for free.
 - **Glow:** `Glow` billboard (a radial gradient, ~1300–2600 px) in the world's accent behind the subject.
+
+## Pastel worlds (light background)
+
+The engine is the same; what changes on light paper:
+- Draw lines in ink or deep pastels (`pastel.accents`), and fill blocks/pans with `pastel.soft` tints and a `#fdfcf8` top face.
+- `Glow` is a soft pastel wash, not a light source. `Dust` uses warm grey and white specks.
+- Fog fades to transparent, so distant geometry dissolves into the paper just like it does into black.
+- Add a per-world wash layer over `PastelStage` that crossfades on flights (see `Washes` in the example).
+- A **camera roll** (`roll: 180` → `0` with `SNAP`) reads as "flip it the other way". Teleport upside-down under a full-screen window, then roll upright on the word.
+- **Hold keys before every snap.** A key's ease runs from the *previous* key, so without a hold the camera drifts toward the next card before its word. Add a key just before the snap that repeats the current framing.
+- Count-ups (`count`) should land on the spoken number (`A("78 000") + 8`), not run ahead of it.
 
 ## Gotchas
 

@@ -1,0 +1,901 @@
+{
+ "duration": 57.72,
+ "clips": [
+  [
+   0.0,
+   57.72
+  ]
+ ],
+ "words": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "text": "we",
+   "start": 0.1,
+   "end": 0.18
+  },
+  {
+   "text": "have",
+   "start": 0.18,
+   "end": 0.3
+  },
+  {
+   "text": "two",
+   "start": 0.3,
+   "end": 0.54
+  },
+  {
+   "text": "best",
+   "start": 0.54,
+   "end": 0.86
+  },
+  {
+   "text": "Frontier",
+   "start": 0.86,
+   "end": 1.32
+  },
+  {
+   "text": "AI",
+   "start": 1.32,
+   "end": 1.56
+  },
+  {
+   "text": "models,",
+   "start": 1.56,
+   "end": 1.94
+  },
+  {
+   "text": "and",
+   "start": 2.0,
+   "end": 2.24
+  },
+  {
+   "text": "they",
+   "start": 2.24,
+   "end": 2.32
+  },
+  {
+   "text": "have",
+   "start": 2.32,
+   "end": 2.46
+  },
+  {
+   "text": "the",
+   "start": 2.46,
+   "end": 2.62
+  },
+  {
+   "text": "same",
+   "start": 2.62,
+   "end": 2.88
+  },
+  {
+   "text": "price",
+   "start": 2.88,
+   "end": 3.24
+  },
+  {
+   "text": "per",
+   "start": 3.24,
+   "end": 3.48
+  },
+  {
+   "text": "token,",
+   "start": 3.48,
+   "end": 3.84
+  },
+  {
+   "text": "but",
+   "start": 4.02,
+   "end": 4.32
+  },
+  {
+   "text": "one",
+   "start": 4.32,
+   "end": 4.5
+  },
+  {
+   "text": "model",
+   "start": 4.5,
+   "end": 4.78
+  },
+  {
+   "text": "actually",
+   "start": 4.78,
+   "end": 5.32
+  },
+  {
+   "text": "cost",
+   "start": 5.32,
+   "end": 5.8
+  },
+  {
+   "text": "twice",
+   "start": 5.8,
+   "end": 6.48
+  },
+  {
+   "text": "as",
+   "start": 6.48,
+   "end": 6.74
+  },
+  {
+   "text": "much.",
+   "start": 6.74,
+   "end": 7.04
+  },
+  {
+   "text": "GPT",
+   "start": 7.16,
+   "end": 7.44
+  },
+  {
+   "text": "-6",
+   "start": 7.44,
+   "end": 7.7
+  },
+  {
+   "text": "and",
+   "start": 7.7,
+   "end": 7.96
+  },
+  {
+   "text": "Fable",
+   "start": 7.96,
+   "end": 8.26
+  },
+  {
+   "text": "5",
+   "start": 8.26,
+   "end": 8.52
+  },
+  {
+   "text": ".1",
+   "start": 8.52,
+   "end": 8.92
+  },
+  {
+   "text": "charge",
+   "start": 8.92,
+   "end": 9.34
+  },
+  {
+   "text": "the",
+   "start": 9.34,
+   "end": 9.52
+  },
+  {
+   "text": "same",
+   "start": 9.52,
+   "end": 9.72
+  },
+  {
+   "text": "price",
+   "start": 9.72,
+   "end": 9.96
+  },
+  {
+   "text": "per",
+   "start": 9.96,
+   "end": 10.14
+  },
+  {
+   "text": "token,",
+   "start": 10.14,
+   "end": 10.5
+  },
+  {
+   "text": "$10",
+   "start": 10.74,
+   "end": 10.92
+  },
+  {
+   "text": "per",
+   "start": 10.92,
+   "end": 11.38
+  },
+  {
+   "text": "million",
+   "start": 11.38,
+   "end": 11.72
+  },
+  {
+   "text": "input",
+   "start": 11.72,
+   "end": 12.12
+  },
+  {
+   "text": "tokens",
+   "start": 12.12,
+   "end": 12.56
+  },
+  {
+   "text": "and",
+   "start": 12.56,
+   "end": 12.82
+  },
+  {
+   "text": "$50",
+   "start": 12.82,
+   "end": 13.12
+  },
+  {
+   "text": "per",
+   "start": 13.12,
+   "end": 13.62
+  },
+  {
+   "text": "million",
+   "start": 13.62,
+   "end": 13.96
+  },
+  {
+   "text": "output",
+   "start": 13.96,
+   "end": 14.32
+  },
+  {
+   "text": "tokens.",
+   "start": 14.32,
+   "end": 14.76
+  },
+  {
+   "text": "And",
+   "start": 14.94,
+   "end": 15.04
+  },
+  {
+   "text": "they",
+   "start": 15.04,
+   "end": 15.12
+  },
+  {
+   "text": "have",
+   "start": 15.12,
+   "end": 15.26
+  },
+  {
+   "text": "the",
+   "start": 15.26,
+   "end": 15.38
+  },
+  {
+   "text": "same",
+   "start": 15.38,
+   "end": 15.68
+  },
+  {
+   "text": "intelligence",
+   "start": 15.68,
+   "end": 16.4
+  },
+  {
+   "text": "score",
+   "start": 16.4,
+   "end": 16.9
+  },
+  {
+   "text": "on",
+   "start": 16.9,
+   "end": 17.38
+  },
+  {
+   "text": "the",
+   "start": 17.38,
+   "end": 17.44
+  },
+  {
+   "text": "artificial",
+   "start": 17.44,
+   "end": 17.74
+  },
+  {
+   "text": "analysis",
+   "start": 17.74,
+   "end": 18.32
+  },
+  {
+   "text": "benchmark.",
+   "start": 18.32,
+   "end": 18.8
+  },
+  {
+   "text": "But",
+   "start": 19.1,
+   "end": 19.24
+  },
+  {
+   "text": "to",
+   "start": 19.24,
+   "end": 19.34
+  },
+  {
+   "text": "finish",
+   "start": 19.34,
+   "end": 19.56
+  },
+  {
+   "text": "the",
+   "start": 19.56,
+   "end": 19.7
+  },
+  {
+   "text": "same",
+   "start": 19.7,
+   "end": 19.9
+  },
+  {
+   "text": "task,",
+   "start": 19.9,
+   "end": 20.2
+  },
+  {
+   "text": "GPT",
+   "start": 20.32,
+   "end": 20.62
+  },
+  {
+   "text": "-6",
+   "start": 20.62,
+   "end": 20.86
+  },
+  {
+   "text": "costs",
+   "start": 20.86,
+   "end": 21.24
+  },
+  {
+   "text": "$3",
+   "start": 21.24,
+   "end": 21.82
+  },
+  {
+   "text": ".26,",
+   "start": 21.82,
+   "end": 22.82
+  },
+  {
+   "text": "whereas",
+   "start": 23.36,
+   "end": 23.62
+  },
+  {
+   "text": "Fable",
+   "start": 23.62,
+   "end": 23.98
+  },
+  {
+   "text": "costs",
+   "start": 23.98,
+   "end": 24.38
+  },
+  {
+   "text": "$7",
+   "start": 24.38,
+   "end": 24.9
+  },
+  {
+   "text": ".63.",
+   "start": 24.9,
+   "end": 26.28
+  },
+  {
+   "text": "And",
+   "start": 26.28,
+   "end": 27.18
+  },
+  {
+   "text": "the",
+   "start": 27.18,
+   "end": 27.28
+  },
+  {
+   "text": "reason",
+   "start": 27.28,
+   "end": 27.44
+  },
+  {
+   "text": "for",
+   "start": 27.44,
+   "end": 27.58
+  },
+  {
+   "text": "that",
+   "start": 27.58,
+   "end": 27.74
+  },
+  {
+   "text": "is",
+   "start": 27.74,
+   "end": 27.96
+  },
+  {
+   "text": "because",
+   "start": 27.96,
+   "end": 28.24
+  },
+  {
+   "text": "Fable",
+   "start": 28.24,
+   "end": 28.8
+  },
+  {
+   "text": "actually",
+   "start": 28.8,
+   "end": 29.16
+  },
+  {
+   "text": "produced",
+   "start": 29.16,
+   "end": 29.56
+  },
+  {
+   "text": "78",
+   "start": 29.56,
+   "end": 30.06
+  },
+  {
+   "text": ",000",
+   "start": 30.06,
+   "end": 30.66
+  },
+  {
+   "text": "tokens",
+   "start": 30.66,
+   "end": 31.04
+  },
+  {
+   "text": "to",
+   "start": 31.04,
+   "end": 31.18
+  },
+  {
+   "text": "complete",
+   "start": 31.18,
+   "end": 31.46
+  },
+  {
+   "text": "the",
+   "start": 31.46,
+   "end": 31.62
+  },
+  {
+   "text": "task,",
+   "start": 31.62,
+   "end": 31.92
+  },
+  {
+   "text": "where",
+   "start": 32.12,
+   "end": 32.18
+  },
+  {
+   "text": "GPT",
+   "start": 32.18,
+   "end": 32.48
+  },
+  {
+   "text": "-6",
+   "start": 32.48,
+   "end": 32.68
+  },
+  {
+   "text": "only",
+   "start": 32.68,
+   "end": 33.14
+  },
+  {
+   "text": "produced",
+   "start": 33.14,
+   "end": 33.62
+  },
+  {
+   "text": "about",
+   "start": 33.62,
+   "end": 34.06
+  },
+  {
+   "text": "27",
+   "start": 34.06,
+   "end": 34.78
+  },
+  {
+   "text": ",000.",
+   "start": 34.78,
+   "end": 35.36
+  },
+  {
+   "text": "So",
+   "start": 35.46,
+   "end": 35.62
+  },
+  {
+   "text": "they",
+   "start": 35.62,
+   "end": 35.74
+  },
+  {
+   "text": "have",
+   "start": 35.74,
+   "end": 35.92
+  },
+  {
+   "text": "the",
+   "start": 35.92,
+   "end": 36.04
+  },
+  {
+   "text": "same",
+   "start": 36.04,
+   "end": 36.22
+  },
+  {
+   "text": "price,",
+   "start": 36.22,
+   "end": 36.58
+  },
+  {
+   "text": "but",
+   "start": 36.72,
+   "end": 37.04
+  },
+  {
+   "text": "you're",
+   "start": 37.04,
+   "end": 37.26
+  },
+  {
+   "text": "actually",
+   "start": 37.26,
+   "end": 37.48
+  },
+  {
+   "text": "buying",
+   "start": 37.48,
+   "end": 38.04
+  },
+  {
+   "text": "way",
+   "start": 38.04,
+   "end": 38.36
+  },
+  {
+   "text": "more",
+   "start": 38.36,
+   "end": 38.74
+  },
+  {
+   "text": "of",
+   "start": 38.74,
+   "end": 38.9
+  },
+  {
+   "text": "them.",
+   "start": 38.9,
+   "end": 39.06
+  },
+  {
+   "text": "And",
+   "start": 39.18,
+   "end": 39.28
+  },
+  {
+   "text": "you",
+   "start": 39.28,
+   "end": 39.34
+  },
+  {
+   "text": "can",
+   "start": 39.34,
+   "end": 39.44
+  },
+  {
+   "text": "flip",
+   "start": 39.44,
+   "end": 39.62
+  },
+  {
+   "text": "it",
+   "start": 39.62,
+   "end": 39.74
+  },
+  {
+   "text": "the",
+   "start": 39.74,
+   "end": 39.86
+  },
+  {
+   "text": "other",
+   "start": 39.86,
+   "end": 40.04
+  },
+  {
+   "text": "way,",
+   "start": 40.04,
+   "end": 40.34
+  },
+  {
+   "text": "where",
+   "start": 40.4,
+   "end": 40.72
+  },
+  {
+   "text": "a",
+   "start": 40.72,
+   "end": 41.2
+  },
+  {
+   "text": "more",
+   "start": 41.2,
+   "end": 41.34
+  },
+  {
+   "text": "cheaper",
+   "start": 41.34,
+   "end": 41.78
+  },
+  {
+   "text": "model",
+   "start": 41.78,
+   "end": 42.18
+  },
+  {
+   "text": "can",
+   "start": 42.18,
+   "end": 42.58
+  },
+  {
+   "text": "actually",
+   "start": 42.58,
+   "end": 42.84
+  },
+  {
+   "text": "cost",
+   "start": 42.84,
+   "end": 43.2
+  },
+  {
+   "text": "more",
+   "start": 43.2,
+   "end": 43.48
+  },
+  {
+   "text": "because",
+   "start": 43.48,
+   "end": 43.72
+  },
+  {
+   "text": "it",
+   "start": 43.72,
+   "end": 44.02
+  },
+  {
+   "text": "needs",
+   "start": 44.02,
+   "end": 44.36
+  },
+  {
+   "text": "to",
+   "start": 44.36,
+   "end": 44.5
+  },
+  {
+   "text": "produce",
+   "start": 44.5,
+   "end": 44.78
+  },
+  {
+   "text": "more",
+   "start": 44.78,
+   "end": 45.04
+  },
+  {
+   "text": "tokens",
+   "start": 45.04,
+   "end": 45.46
+  },
+  {
+   "text": "to",
+   "start": 45.46,
+   "end": 45.7
+  },
+  {
+   "text": "complete",
+   "start": 45.7,
+   "end": 45.96
+  },
+  {
+   "text": "the",
+   "start": 45.96,
+   "end": 46.1
+  },
+  {
+   "text": "task.",
+   "start": 46.1,
+   "end": 46.38
+  },
+  {
+   "text": "So",
+   "start": 46.56,
+   "end": 46.74
+  },
+  {
+   "text": "don't",
+   "start": 46.74,
+   "end": 46.94
+  },
+  {
+   "text": "compare",
+   "start": 46.94,
+   "end": 47.22
+  },
+  {
+   "text": "price",
+   "start": 47.22,
+   "end": 47.6
+  },
+  {
+   "text": "per",
+   "start": 47.6,
+   "end": 47.8
+  },
+  {
+   "text": "token.",
+   "start": 47.8,
+   "end": 48.14
+  },
+  {
+   "text": "Compare",
+   "start": 48.26,
+   "end": 48.52
+  },
+  {
+   "text": "these",
+   "start": 48.52,
+   "end": 48.86
+  },
+  {
+   "text": "three",
+   "start": 48.86,
+   "end": 49.16
+  },
+  {
+   "text": "things.",
+   "start": 49.16,
+   "end": 49.64
+  },
+  {
+   "text": "How",
+   "start": 49.9,
+   "end": 50.2
+  },
+  {
+   "text": "good",
+   "start": 50.2,
+   "end": 50.7
+  },
+  {
+   "text": "the",
+   "start": 50.7,
+   "end": 50.94
+  },
+  {
+   "text": "actual",
+   "start": 50.94,
+   "end": 51.22
+  },
+  {
+   "text": "result",
+   "start": 51.22,
+   "end": 51.6
+  },
+  {
+   "text": "is,",
+   "start": 51.6,
+   "end": 51.88
+  },
+  {
+   "text": "what",
+   "start": 52.0,
+   "end": 52.18
+  },
+  {
+   "text": "the",
+   "start": 52.18,
+   "end": 52.32
+  },
+  {
+   "text": "whole",
+   "start": 52.32,
+   "end": 52.52
+  },
+  {
+   "text": "task",
+   "start": 52.52,
+   "end": 52.88
+  },
+  {
+   "text": "costs,",
+   "start": 52.88,
+   "end": 53.3
+  },
+  {
+   "text": "and",
+   "start": 53.4,
+   "end": 53.7
+  },
+  {
+   "text": "how",
+   "start": 53.7,
+   "end": 53.86
+  },
+  {
+   "text": "long",
+   "start": 53.86,
+   "end": 54.1
+  },
+  {
+   "text": "it",
+   "start": 54.1,
+   "end": 54.24
+  },
+  {
+   "text": "actually",
+   "start": 54.24,
+   "end": 54.52
+  },
+  {
+   "text": "takes.",
+   "start": 54.52,
+   "end": 54.94
+  },
+  {
+   "text": "And",
+   "start": 54.94,
+   "end": 55.4
+  },
+  {
+   "text": "I",
+   "start": 55.4,
+   "end": 55.48
+  },
+  {
+   "text": "have",
+   "start": 55.48,
+   "end": 55.64
+  },
+  {
+   "text": "full",
+   "start": 55.64,
+   "end": 55.94
+  },
+  {
+   "text": "breakdown",
+   "start": 55.94,
+   "end": 56.38
+  },
+  {
+   "text": "of",
+   "start": 56.38,
+   "end": 56.62
+  },
+  {
+   "text": "that",
+   "start": 56.62,
+   "end": 56.88
+  },
+  {
+   "text": "down",
+   "start": 56.88,
+   "end": 57.28
+  },
+  {
+   "text": "below.",
+   "start": 57.28,
+   "end": 57.5
+  }
+ ]
+}

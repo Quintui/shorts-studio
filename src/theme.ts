@@ -9,8 +9,8 @@ import { createContext, useContext } from "react";
 
 export type Theme = {
   name: string;
-  /** Split-layout backdrop. "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look. */
-  background: "grey-grid" | "cream-grid" | "black";
+  /** Split-layout backdrop. "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look, "pastel" = Cursor-like painted paper. */
+  background: "grey-grid" | "cream-grid" | "black" | "pastel";
   /** Settled text colour. */
   ink: string;
   /** Secondary text (labels, mono captions). */
@@ -106,6 +106,44 @@ export const dark: Theme = {
   grade: "brightness(0.94) contrast(1.06) saturate(0.88)",
   grain: 0.05,
   musicVolume: 0.17,
+};
+
+/**
+ * Pastel worlds: Cursor-like warm off-white paper, warm ink, painterly pastel
+ * light, with the dark style's 3D camera worlds. Each world gets one soft accent.
+ * `soft` holds the matching fill tints (washes behind cards, glows, bars).
+ */
+export const pastel: Theme & { soft: Theme["accents"]; orange: string; paper: string; panel: string } = {
+  name: "pastel",
+  background: "pastel",
+  ink: "#26251e",
+  muted: "#8a8678",
+  revealFrom: "#c9c5b8",
+  hairline: "rgba(38,37,30,0.10)",
+  marker: "#f54e00",
+  accents: { violet: "#8f7ad9", red: "#e0735f", cyan: "#4fa3b8", green: "#6aa57a", blue: "#6b8fd6", amber: "#c99536" },
+  soft: { violet: "#ddd3f6", red: "#f8d2c6", cyan: "#cbe6ec", green: "#d3e7d2", blue: "#d3def5", amber: "#f5e3b8" },
+  orange: "#f54e00",
+  paper: "#f7f7f4",
+  panel: "#fbfbf9",
+  chip: { bg: "#fbfbf9", fg: "#26251e" },
+  node: { border: "#26251e", bg: "rgba(251,251,249,0.85)" },
+  caption: {
+    pill: {
+      color: "#26251e",
+      background: "rgba(251,251,249,0.94)",
+      border: "1px solid rgba(38,37,30,0.10)",
+      padding: "10px 20px 14px",
+      borderRadius: 16,
+      boxShadow: "0 10px 30px rgba(60,50,30,0.10)",
+    },
+    full: FULL_CAPTION,
+    y: 1205,
+  },
+  card: { boxShadow: "0 0 0 1.5px rgba(255,255,255,0.9), 0 30px 70px rgba(70,60,40,0.18)" },
+  grade: "brightness(1.03) contrast(0.96) saturate(0.92)",
+  grain: 0.05,
+  musicVolume: 0.18,
 };
 
 const ThemeContext = createContext<Theme>(light);

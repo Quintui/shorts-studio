@@ -9,7 +9,7 @@ import { loadFont as loadInterTight } from "@remotion/google-fonts/InterTight";
 import { loadFont as loadInstrument } from "@remotion/google-fonts/InstrumentSerif";
 import { loadFont as loadMono } from "@remotion/google-fonts/GeistMono";
 
-export const SANS = loadInterTight("normal", { weights: ["600", "700", "800", "900"], subsets: ["latin"] }).fontFamily;
+export const SANS = loadInterTight("normal", { weights: ["400", "500", "600", "700", "800", "900"], subsets: ["latin"] }).fontFamily;
 export const SERIF = loadInstrument("italic", { weights: ["400"], subsets: ["latin"] }).fontFamily;
 export const MONO = loadMono("normal", { weights: ["400", "500", "700"], subsets: ["latin"] }).fontFamily;
 

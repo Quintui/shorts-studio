@@ -78,11 +78,38 @@ export const BlackStage: React.FC = () => (
   <AbsoluteFill style={{ background: "radial-gradient(ellipse 90% 55% at 50% 30%, #0e0e10 0%, #000 70%)" }} />
 );
 
+/**
+ * Pastel worlds stage: warm off-white paper lit by soft painted light (lavender
+ * sky, peach horizon, sage ground), like the paintings behind Cursor's windows.
+ * `tint` (0–1) and `hue` let a short shift the wash per world.
+ */
+export const PastelStage: React.FC<{ hue?: string; tint?: number }> = ({ hue, tint = 0 }) => {
+  const th = useTheme();
+  return (
+    <AbsoluteFill style={{ background: "#f7f7f4" }}>
+      <AbsoluteFill
+        style={{
+          background: [
+            "radial-gradient(ellipse 85% 38% at 18% 8%, rgba(206,196,240,0.55), rgba(206,196,240,0) 70%)",
+            "radial-gradient(ellipse 70% 34% at 88% 20%, rgba(190,214,240,0.5), rgba(190,214,240,0) 70%)",
+            "radial-gradient(ellipse 90% 30% at 60% 52%, rgba(248,214,196,0.45), rgba(248,214,196,0) 70%)",
+            "radial-gradient(ellipse 80% 26% at 20% 70%, rgba(208,228,206,0.45), rgba(208,228,206,0) 70%)",
+          ].join(", "),
+        }}
+      />
+      {hue && tint > 0 && (
+        <AbsoluteFill style={{ opacity: tint, background: `radial-gradient(ellipse 80% 45% at 50% 32%, ${hue}, rgba(247,247,244,0) 72%)` }} />
+      )}
+      <Grain opacity={th.grain} />
+    </AbsoluteFill>
+  );
+};
+
 /** The split-layout backdrop the theme asks for. Put it first, under everything. */
-export const Backdrop: React.FC<{ variant?: "grey-grid" | "cream-grid" | "black" }> = ({ variant }) => {
+export const Backdrop: React.FC<{ variant?: "grey-grid" | "cream-grid" | "black" | "pastel" }> = ({ variant }) => {
   const th = useTheme();
   const v = variant ?? th.background;
-  return v === "black" ? <BlackStage /> : v === "cream-grid" ? <CreamGrid /> : <GreyGrid />;
+  return v === "black" ? <BlackStage /> : v === "pastel" ? <PastelStage /> : v === "cream-grid" ? <CreamGrid /> : <GreyGrid />;
 };
 
 /* ---------------------------------------------------------------- motion */
@@ -208,6 +235,7 @@ export const Chip: React.FC<{
         background: th.chip.bg,
         color: th.chip.fg,
         border: th.name === "light" ? undefined : `1.5px solid ${th.hairline}`,
+        boxShadow: th.name === "pastel" ? "0 6px 18px rgba(60,50,30,0.08)" : undefined,
         padding: mono ? "10px 18px" : "6px 16px 8px",
         borderRadius: 4,
         fontFamily: mono ? MONO : SANS,

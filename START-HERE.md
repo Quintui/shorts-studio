@@ -8,7 +8,8 @@
 New video is in input/. Use the find-shorts skill: transcribe it and propose the best shorts.
 After I pick, use cut-short and edit-short to make them. Style: dark worlds (examples/agent),
 unless I say "light", which means the reference style (examples/streaming, reference/),
-or "pastel", which means the pastel worlds style (examples/token-pricing).
+or "pastel", which means the pastel worlds style (examples/token-pricing),
+or "cursor", which means the cursor style (examples/research-subagents).
 ```
 
 ## Useful follow-ups
@@ -16,6 +17,7 @@ or "pastel", which means the pastel worlds style (examples/token-pricing).
 - "Make #2 and #4." / "Make the one about X, ~35 seconds."
 - "Use the light reference style for this one."
 - "Pastel worlds for this one." (Cursor-like colours, dark-worlds motion)
+- "Cursor style for this one." (the WebMCP B-roll look: warm near-black, painted landscape, one floating panel, Geist medium)
 - "New theme: warmer, cream background, orange accent. Save it as a preset in src/theme.ts."
 - "The pipeline beat is too fast; give each node a beat longer."
 - "Re-render and send me the file."

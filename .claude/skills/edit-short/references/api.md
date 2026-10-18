@@ -13,7 +13,7 @@ FPS                                        // 30
 
 ## Theme (`theme.ts`)
 
-`light` (reference look), `dark` (worlds look) and `pastel` (pastel worlds look; adds `pastel.soft.*` fill tints, `pastel.orange`, `pastel.paper`, `pastel.panel`). Wrap the short in `<ThemeProvider value={THEME}>` and read it with `useTheme()`:
+`light` (reference look), `dark` (worlds look), `pastel` (pastel worlds look; adds `pastel.soft.*` fill tints, `pastel.orange`, `pastel.paper`, `pastel.panel`) and `cursor` (warm near-black + painted landscape; adds `cursor.orange`, `cursor.base`, `cursor.panel`, `cursor.raised`, `cursor.pastels.*`, `cursor.good`/`bad`). Wrap the short in `<ThemeProvider value={THEME}>` and read it with `useTheme()`:
 - `ink`, `muted`, `revealFrom`, `hairline`, `marker`
 - `accents.{violet, red, cyan, green, blue, amber}`
 - `chip`, `node`, `caption.{pill, full, y}`, `card`, `grade`, `grain`, `musicVolume`
@@ -80,3 +80,22 @@ For `theme.pastel` shorts, on top of the world camera:
 | `pop(frame, t0)`, `fadeOut`, `count(frame, t0, d, to)` | back-out pop-in, fade, count-up that lands on a spoken number |
 | `SNAP`, `GLIDE`, `FLIGHT`, `HOLD`, `backOut` | camera / motion easings |
 | `PastelStage` (in `kit.tsx`) | the painted-paper backdrop |
+
+## Cursor kit (`lib/cursor.tsx`)
+
+For `theme.cursor` shorts (full guide: `cursor.md`). 2D camera, not the 3D world engine.
+
+| | |
+|---|---|
+| `cameraAt(start, moves, frame)` | `{x, y, zoom}` from sequential `{at, dur, x?, y?, zoom?, ease?}` moves; log-space zoom + a breath of drift |
+| `<Stage cam anchor? dim? tint? tintO?>` | the rounded painted card (`STAGE`, y 52–1370) with parallax layers from `public/backdrops/<painting>/`; children live in world px. `anchor` = current world origin |
+| `<At x y anchor?>` | place children at a world point (`center` / `top` / `top-left`) |
+| `sans(size)` / `ed(size)` / `mono(size)` | Geist medium / Newsreader italic / Geist Mono styles; `HALO` text shadow for type on the painting |
+| `<Wd at out? ink?>` | one spoken word: rises in, colour settles from the dim reveal ink |
+| `<Rise at out? preset?>` | a block that rises in (and sinks away) |
+| `<Panel w title? url? tabs? right?>` | the one window on screen: dark warm panel, dots, title / URL pill / file tabs |
+| `<ToolRow name args start doneAt hot?>`, `<Status start doneAt>` | tool-call row with spinner → check; `hot` lights it orange |
+| `<Tag tone>`, `<Dot c>`, `<TypeOn text start cps>` | pastel pill, dot, typed text with an orange caret |
+| `<Title from to lines size?>` | full-screen title: Geist medium sentence case, `{serif, accent}` parts |
+| `sp(frame, at, preset)`, `prog(frame, at, dur, ease)`, `rise(t)`, `popIn(t)` | springs (`smooth`, `soft`, `gentle`, `snappy`), eased progress, entrances |
+| `<CSfx name at variant? volume? dur?>` | `whoosh`, `whooshAir`, `pop`, `popLight`, `click`, `shutter`, `typing`, `key` (3 variants) |

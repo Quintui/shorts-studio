@@ -30,7 +30,17 @@
     "fe-riser.mp3": "~/Desktop/youtube/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/QUICK RISER (7).wav",
     "fe-boom.mp3": "~/Desktop/youtube/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/336 SFX/MIX/Cinematic Boom Soft.wav",
     "fe-confirm.mp3": "~/Desktop/youtube/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/miraclei-sample_confirm_accept02_kofi_by_miraclei-364180.mp3",
-    "fe-snap.mp3": "~/Desktop/youtube/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/finger-snap-reverb-423222.mp3"
+    "fe-snap.mp3": "~/Desktop/youtube/1000+UR.FASTEDITOR SFX/1000+UR.FASTEDITOR SFX/450 cinematic sound effects/mix/finger-snap-reverb-423222.mp3",
+    "cursor/whoosh.wav": "~/Programming/broll-engine/public/sfx/whoosh.wav",
+    "cursor/whoosh-air.wav": "~/Programming/broll-engine/public/sfx/whoosh-air.wav",
+    "cursor/pop.wav": "~/Programming/broll-engine/public/sfx/pop.wav",
+    "cursor/pop-light.wav": "~/Programming/broll-engine/public/sfx/pop-light.wav",
+    "cursor/click.wav": "~/Programming/broll-engine/public/sfx/click.wav",
+    "cursor/shutter.wav": "~/Programming/broll-engine/public/sfx/shutter.wav",
+    "cursor/typing.wav": "~/Programming/broll-engine/public/sfx/typing.wav",
+    "cursor/key-1.wav": "~/Programming/broll-engine/public/sfx/key-1.wav",
+    "cursor/key-2.wav": "~/Programming/broll-engine/public/sfx/key-2.wav",
+    "cursor/key-3.wav": "~/Programming/broll-engine/public/sfx/key-3.wav"
   },
   "music": "~/Desktop/youtube/main-audio-background.mp3"
 }

@@ -101,8 +101,8 @@ def _diff(a: bytes, b: bytes) -> float:
     return sum(abs(x - y) for x, y in zip(a, b)) / len(a)
 
 
-def glitch_frames(fr: list[bytes], max_run=3) -> list[int]:
-    """Runs of 1–3 frames that differ sharply from both sides while the two sides agree —
+def glitch_frames(fr: list[bytes], max_run=5) -> list[int]:
+    """Runs of 1–5 frames that differ sharply from both sides while the two sides agree —
     Chrome capturing a half-painted frame (shows as a tiled/blank "flash")."""
     bad: set[int] = set()
     n = len(fr)
@@ -117,11 +117,13 @@ def glitch_frames(fr: list[bytes], max_run=3) -> list[int]:
 
 
 def blank_speaker_frames(fr: list[bytes]) -> list[int]:
-    """Frames whose speaker area (bottom card / face, x 200–880 y 1500–1900) is empty."""
+    """Frames whose speaker area (bottom card / face, x 200–880 y 1500–1900) is empty: near black,
+    blown out, or one flat fill (a coloured base like the cursor theme's warm #14120e has no texture)."""
     out = []
     for i, f in enumerate(fr):
         vals = [f[y * QA_W + x] for y in range(75, 95) for x in range(10, 44)]
         m = sum(vals) / len(vals)
-        if m < 6 or m > 200:
+        sd = (sum((v - m) ** 2 for v in vals) / len(vals)) ** 0.5
+        if m < 6 or m > 200 or sd < 2.5:
             out.append(i)
     return out

@@ -5,7 +5,8 @@ usage: python3 scripts/setup_assets.py
 Reads assets.config.json (copy assets.config.example.json and point it at your files):
   { "sfx": { "whoosh.mp3": "~/Desktop/sounds/whoosh.mp3", ... },  "music": "~/Desktop/music-bed.mp3" }
 
-Shorts reference effects by the left-hand names via <Sfx src="whoosh.mp3" …/>.
+Shorts reference effects by the left-hand names via <Sfx src="whoosh.mp3" …/>. Names may include a
+subfolder ("cursor/whoosh.wav" → public/sfx/cursor/whoosh.wav, played by <CSfx> in lib/cursor.tsx).
 A source in another format (e.g. .wav) is transcoded with ffmpeg to the target's extension.
 Why not commit them: stock SFX licences (e.g. Mixkit) forbid redistributing the files themselves.
 """
@@ -42,6 +43,7 @@ for name, src in cfg.get("sfx", {}).items():
         missing.append(f"{name} ← {src}")
         continue
     try:
+        (dst / name).parent.mkdir(parents=True, exist_ok=True)
         materialise(p)
         if p.suffix.lower() == Path(name).suffix.lower():
             shutil.copy(p, dst / name)

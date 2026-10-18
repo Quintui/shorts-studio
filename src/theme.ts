@@ -6,11 +6,12 @@
  */
 import type React from "react";
 import { createContext, useContext } from "react";
+import { GEIST } from "./lib/fonts";
 
 export type Theme = {
   name: string;
-  /** Split-layout backdrop. "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look, "pastel" = Cursor-like painted paper. */
-  background: "grey-grid" | "cream-grid" | "black" | "pastel";
+  /** Split-layout backdrop. "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look, "pastel" = Cursor-like painted paper, "cursor" = warm near-black + painted landscape. */
+  background: "grey-grid" | "cream-grid" | "black" | "pastel" | "cursor";
   /** Settled text colour. */
   ink: string;
   /** Secondary text (labels, mono captions). */
@@ -144,6 +145,68 @@ export const pastel: Theme & { soft: Theme["accents"]; orange: string; paper: st
   grade: "brightness(1.03) contrast(0.96) saturate(0.92)",
   grain: 0.05,
   musicVolume: 0.18,
+};
+
+/**
+ * Cursor: the look of the WebMCP B-rolls (~/Programming/broll-engine), inspired by
+ * Cursor's dark landing page. Warm near-black base, a hand-painted landscape behind
+ * crisp UI, thin warm hairlines, warm off-white type in Geist *medium* (never bold),
+ * Newsreader italic for rare accents, and ONE orange accent for key moments. Pastels
+ * only for tags; green/red only carry meaning. Kit: lib/cursor.tsx.
+ */
+export const cursor: Theme & {
+  orange: string;
+  base: string;
+  inset: string;
+  panel: string;
+  raised: string;
+  raisedHi: string;
+  borderStrong: string;
+  faint: string;
+  good: string;
+  bad: string;
+  pastels: { lavender: string; sage: string; sky: string; ochre: string; rose: string; clay: string };
+} = {
+  name: "cursor",
+  background: "cursor",
+  ink: "#ece6da",
+  muted: "#a39d90",
+  faint: "#6f6a60",
+  revealFrom: "#4d483f",
+  hairline: "rgba(236,226,205,0.09)",
+  borderStrong: "rgba(236,226,205,0.15)",
+  marker: "#f0894c",
+  orange: "#f0894c",
+  base: "#14120e",
+  inset: "#100f0b",
+  panel: "#1c1a15",
+  raised: "#24221c",
+  raisedHi: "#2d2a23",
+  good: "#8fbf86",
+  bad: "#e0806f",
+  accents: { violet: "#b5a9d8", red: "#e0806f", cyan: "#9fb6cc", green: "#8fbf86", blue: "#9fb6cc", amber: "#d6b680" },
+  pastels: { lavender: "#b5a9d8", sage: "#a7be9a", sky: "#9fb6cc", ochre: "#d6b680", rose: "#d9a7a0", clay: "#c99a7b" },
+  chip: { bg: "#24221c", fg: "#ece6da" },
+  node: { border: "rgba(236,226,205,0.15)", bg: "#1c1a15" },
+  caption: {
+    pill: {
+      // Captions.tsx spreads this last, so the Geist medium face wins over the default heavy grotesk.
+      fontFamily: GEIST,
+      fontWeight: 500,
+      letterSpacing: "-0.03em",
+      color: "#ece6da",
+      background: "rgba(28,26,21,0.94)",
+      boxShadow: "inset 0 0 0 1px rgba(236,226,205,0.15), 0 20px 50px -18px rgba(8,6,3,0.7)",
+      padding: "12px 24px 16px",
+      borderRadius: 16,
+    },
+    full: { ...FULL_CAPTION, fontFamily: GEIST, fontWeight: 500, letterSpacing: "-0.03em", color: "#f1ebdf" },
+    y: 1205,
+  },
+  card: { boxShadow: "0 0 0 1.5px rgba(236,226,205,0.15), 0 50px 120px -20px rgba(8,6,3,0.75)" },
+  grade: "brightness(0.95) contrast(1.05) saturate(0.86) sepia(0.06)",
+  grain: 0.05,
+  musicVolume: 0.15,
 };
 
 const ThemeContext = createContext<Theme>(light);

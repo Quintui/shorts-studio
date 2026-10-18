@@ -79,3 +79,13 @@ The dark worlds motion with a light, Cursor-like palette (cursor.com: warm off-w
 - **Objects:** Cursor-style app windows (`Win`: warm panel, grey traffic lights, centred file-name title), pill tags (`Tag`), soft-filled 3D blocks (`boxFaces(…, soft, accent, "#fdfcf8")`), wireframe line art in deep pastels.
 - **Motion:** identical to dark worlds: one continuous camera, a world per beat, whips/cranes/fly-throughs, a camera roll for a "flip", full-screen face windows hiding teleports.
 - **Sound:** FASTEDITOR pack (`fe-*.mp3`), chosen to match the content (cash register on money, clock tick on time, digital type on printing).
+
+## The "cursor" variant (examples/research-subagents)
+
+The look of Kristian's WebMCP B-rolls (`~/Programming/broll-engine`), inspired by Cursor's dark landing page:
+- **Palette (`theme.cursor`):** warm near-black base `#14120e`, panels `#1c1a15` / `#24221c`, warm off-white ink `#ece6da`, muted `#a39d90`, hairlines `rgba(236,226,205,0.09)`, ONE orange `#f0894c`. Muted pastels only for tags; green/red only for meaning.
+- **Backdrop:** a rounded card holding a hand-painted landscape (`public/backdrops/lake-dusk`, five parallax layers) dimmed toward the base. Crisp UI floating over painted art is the signature.
+- **Type:** Geist **medium** (never bold) for headlines and UI, Geist Mono for code and tool names, Newsreader italic for rare accent words. Sentence case, also on full-screen titles (no ALL-CAPS emphasis).
+- **Objects:** at most one real panel on screen (agent chat, editor, settings); everything else is bare type on the painting.
+- **Motion:** a 2D camera glides and pushes through one world per beat; calm critically damped springs, fade + rise + de-blur entrances, nothing bouncy.
+- **Sound:** quiet, level-matched UI foley only on real events (panel moves, clicks, tools registering, typing).

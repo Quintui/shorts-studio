@@ -1,6 +1,6 @@
 ---
 name: edit-short
-description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the light reference style, the dark 3D "worlds" style or the pastel 3D "worlds" style, anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
+description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the light reference style, the dark 3D "worlds" style, the pastel 3D "worlds" style or the "cursor" style (warm near-black + painted landscape, from the WebMCP B-rolls), anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
 ---
 
 # Edit a short
@@ -13,6 +13,7 @@ Before building, read:
   - `examples/streaming/Short.tsx`: **light reference style** (grid paper, black type, chips, diagrams, UI mockups, red marker circles)
   - `examples/agent/Short.tsx`: **dark worlds style** (one continuous 3D camera through SVG worlds, one accent per world)
   - `examples/token-pricing/Short.tsx`: **pastel worlds style** (the same camera on Cursor-like pastel paper, app windows, soft-filled blocks; kit in `src/lib/pastel.tsx`)
+  - `examples/research-subagents/Short.tsx` + `references/cursor.md`: **cursor style** (warm near-black, hand-painted lake parallaxing behind one floating panel, Geist medium, one orange accent; kit in `src/lib/cursor.tsx`)
 - `references/api.md`: what the kit gives you
 - for the dark or pastel style, also `references/worlds.md`
 

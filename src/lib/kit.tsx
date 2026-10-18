@@ -13,6 +13,7 @@ import {
 } from "remotion";
 import { MONO, SANS, SERIF } from "./fonts";
 import { useTheme } from "../theme";
+import { Stage } from "./cursor";
 
 export const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
@@ -106,10 +107,10 @@ export const PastelStage: React.FC<{ hue?: string; tint?: number }> = ({ hue, ti
 };
 
 /** The split-layout backdrop the theme asks for. Put it first, under everything. */
-export const Backdrop: React.FC<{ variant?: "grey-grid" | "cream-grid" | "black" | "pastel" }> = ({ variant }) => {
+export const Backdrop: React.FC<{ variant?: "grey-grid" | "cream-grid" | "black" | "pastel" | "cursor" }> = ({ variant }) => {
   const th = useTheme();
   const v = variant ?? th.background;
-  return v === "black" ? <BlackStage /> : v === "pastel" ? <PastelStage /> : v === "cream-grid" ? <CreamGrid /> : <GreyGrid />;
+  return v === "cursor" ? <Stage cam={{ x: 0, y: 0, zoom: 1 }} /> : v === "black" ? <BlackStage /> : v === "pastel" ? <PastelStage /> : v === "cream-grid" ? <CreamGrid /> : <GreyGrid />;
 };
 
 /* ---------------------------------------------------------------- motion */

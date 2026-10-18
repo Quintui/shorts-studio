@@ -8,7 +8,7 @@ This repo turns one long-form talking-head video into edited vertical shorts (10
 
 1. **`find-shorts`**: transcribe with Whisper and propose ranked short candidates with exact cut points → `work/shorts-plan.md`. Ask the user which to make.
 2. **`cut-short`**: lock the clip list (verifying every seam), then cut, normalise the voice, matte the speaker and track the head → `public/shorts/<name>/`.
-3. **`edit-short`**: design and build the composition (light reference, dark worlds or pastel worlds style), render, run QA and review the frames, then hand over the MP4.
+3. **`edit-short`**: design and build the composition (light reference, dark worlds, pastel worlds or cursor style), render, run QA and review the frames, then hand over the MP4.
 
 Read the matching `SKILL.md` before each phase. They hold the craft rules that made the first shorts good.
 
@@ -26,7 +26,7 @@ Read the matching `SKILL.md` before each phase. They hold the craft rules that m
 ```bash
 python3 scripts/transcribe.py [video]          # → work/transcript.{json,md}, work/source.json, work/audio.wav
 python3 scripts/probe_audio.py words|env|try … # seam tools (see cut-short skill)
-python3 scripts/new_short.py <name> --theme dark|light|pastel   # scaffold src/shorts/<name>/ + register it
+python3 scripts/new_short.py <name> --theme dark|light|pastel|cursor   # scaffold src/shorts/<name>/ + register it
 python3 scripts/prep_short.py <name>           # cut + voice −14 LUFS + words + matte + head alpha + shot.json + music bed
 npm run studio                                 # Remotion Studio
 npm run render -- Short<Name>                  # render + QA
@@ -39,11 +39,11 @@ python3 scripts/setup_assets.py                # copy local SFX into public/sfx 
 ```
 input/             the long-form video (git-ignored)
 work/              transcript, source info, shorts-plan.md (per video)
-src/theme.ts       light + dark + pastel themes: colours, caption pill, speaker card, grade, grain, music level
-src/lib/           kit.tsx (reveals, chips, lines, marker circles, motion), Speaker, Captions, world.tsx (3D camera), pastel.tsx (pastel-worlds pieces), timing, fonts
+src/theme.ts       light + dark + pastel + cursor themes: colours, caption pill, speaker card, grade, grain, music level
+src/lib/           kit.tsx (reveals, chips, lines, marker circles, motion), Speaker, Captions, world.tsx (3D camera), pastel.tsx (pastel-worlds pieces), cursor.tsx (cursor style: painted stage, 2D camera, panels), timing, fonts
 src/shorts/<name>/ Short.tsx + clips.json per short; index.ts registers them
 public/shorts/<name>/ speaker.mp4, head_alpha.webm, matte.mp4, words.json, shot.json, music.mp3 (generated)
-examples/          three finished edits: streaming (light reference), agent (dark 3D worlds), token-pricing (pastel 3D worlds)
+examples/          four finished edits: streaming (light reference), agent (dark 3D worlds), token-pricing (pastel 3D worlds), research-subagents (cursor)
 reference/         the reference short + STYLE.md breakdown + frame sheets: the north star for the look
 templates/short/   starter Short.tsx used by new_short.py
 ```

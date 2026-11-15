@@ -180,7 +180,7 @@ export type Cut = { in: number; out: number };
 export const CUT = { flipIn: 16, recede: 14, cover: 14, flipOut: 10, settle: 18 } as const;
 /** The Speaker's full-face window for a cut (pass these as Speaker `full`). */
 export const faceRange = (c: Cut): [number, number] => [c.in + CUT.flipIn, c.out + CUT.cover];
-/** When the next section's landscape is at rest (its content can come in from here). */
+/** When the next section's landscape is at rest. Its content can start coming in ~12 frames earlier, during the settle. */
 export const cutEnd = (c: Cut) => c.out + CUT.cover + CUT.flipOut + CUT.settle;
 
 export const AsciiCut: React.FC<{
@@ -527,6 +527,7 @@ export const Lights: React.FC<{ size?: number }> = ({ size = 18 }) => (
  * radius 44, deep soft shadow, specular rim. Children start `TOOLBAR` px below the top.
  */
 export const TOOLBAR = 96;
+const SOLID_BEHIND: CSSProperties = { backdropFilter: "none", WebkitBackdropFilter: "none", background: "linear-gradient(160deg, rgba(255,255,255,.98), rgba(246,246,248,.94))" };
 export const Win: React.FC<{ x: number; y: number; w: number; h: number; title?: string; right?: ReactNode; children?: ReactNode; style?: CSSProperties }> = ({
   x,
   y,
@@ -546,8 +547,10 @@ export const Win: React.FC<{ x: number; y: number; w: number; h: number; title?:
         <div style={{ position: "absolute", left: 0, right: 0, top: 0, height: TOOLBAR + 26, background: "linear-gradient(#fbfbfc 55%, rgba(251,251,252,0))" }} />
         <div style={{ position: "absolute", left: 20, right: 20, top: 17, height: 62, display: "flex", alignItems: "center", gap: 14 }}>
           <div style={{ padding: "0 10px" }}><Lights /></div>
-          {title && <Capsule>{title}</Capsule>}
-          {right && <Capsule style={{ marginLeft: "auto" }}>{right}</Capsule>}
+          {/* these capsules float over the window's own solid content, where a backdrop blur shows nothing; without it
+              headless Chrome can't drop their contents under load (a blind test lost the right capsule's text on ~half the frames) */}
+          {title && <Capsule style={SOLID_BEHIND}>{title}</Capsule>}
+          {right && <Capsule style={{ ...SOLID_BEHIND, marginLeft: "auto" }}>{right}</Capsule>}
         </div>
       </div>
       <div style={{ position: "absolute", inset: 0, borderRadius: R, pointerEvents: "none", boxShadow: "inset 0 1px 0 rgba(255,255,255,.95), inset 0 0 0 1px rgba(255,255,255,.4)" }} />

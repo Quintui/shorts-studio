@@ -138,3 +138,37 @@ def intended_no_speaker(comp: str) -> set[int]:
         if tsx.exists() and qa.exists() and f"export const {comp}" in tsx.read_text():
             return {i for a, b in json.loads(qa.read_text()).get("noSpeaker", []) for i in range(a, b)}
     return set()
+
+
+FL_W, FL_H = 36, 64  # one value per 30 px tile of the 1080×1920 frame
+
+
+def tile_frames(source: str, start_number: int | None = None) -> list[bytes]:
+    """Frames as 36×64 grey tiles (area-averaged): fine enough to see a small element vanish.
+    `source` is a video, or an image-sequence pattern when `start_number` is given."""
+    args = ["-framerate", "30", "-start_number", str(start_number), "-i", source] if start_number is not None else ["-i", source]
+    raw = subprocess.run(["ffmpeg", "-v", "error", *args, "-vf", f"scale={FL_W}:{FL_H}:flags=area,format=gray", "-f", "rawvideo", "-"],
+                         capture_output=True, check=True).stdout
+    return [raw[i * FL_W * FL_H:(i + 1) * FL_W * FL_H] for i in range(len(raw) // (FL_W * FL_H))]
+
+
+def local_flicker_frames(fr: list[bytes], thresh=6, y_max=1140) -> list[int]:
+    """1–2-frame runs where a patch of tiles in the graphics zone (y < y_max: above the caption and the speaker
+    card) differs from BOTH neighbours while the neighbours agree: an element Chrome failed to paint on that frame
+    (a toolbar capsule's text, a label). glitch_frames (54×96, whole frame) can't see these. Real motion changes
+    the neighbours too, so it doesn't trip this; his hands and the captions are outside the zone."""
+    bad: set[int] = set()
+    n, rows = len(fr), y_max // 30
+    for run in (1, 2):
+        for i in range(1, n - run):
+            a, b = fr[i - 1], fr[i + run]
+            hit = set()
+            for p in range(rows * FL_W):
+                outside = abs(a[p] - b[p])
+                inside = min(min(abs(fr[k][p] - a[p]), abs(fr[k][p] - b[p])) for k in range(i, i + run))
+                if inside >= thresh and outside <= inside * 0.3:
+                    hit.add(p)
+            # a missing element is a patch: two touching tiles at least (glyph churn hits single tiles)
+            if any(p + 1 in hit and (p + 1) % FL_W or p + FL_W in hit for p in hit):
+                bad.update(range(i, i + run))
+    return sorted(bad)

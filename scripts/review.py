@@ -22,7 +22,7 @@ if cmd == "stills":
             subprocess.run(["npx", "remotion", "still", target, str(p), f"--frame={f}", "--log=error"], check=True, cwd=ROOT)
             files.append(p)
         inputs = sum((["-i", str(p)] for p in files), [])
-        out = REV / f"{target}-stills.jpg"
+        out = REV / f"{target}-stills-{rest[0]}-{rest[-1]}.jpg"  # one file per set of frames: earlier sheets stay
         subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex",
                         "".join(f"[{i}]" for i in range(len(files))) + f"hstack={len(files)},scale={min(3000, 400 * len(files))}:-1",
                         str(out)], check=True)
@@ -36,7 +36,7 @@ elif cmd == "motion":
                             "fps=10,crop=1080:1300:0:0,scale=150:-1,tile=16x1", "-frames:v", "1", str(p)], check=True)
             rows.append(p)
         inputs = sum((["-i", str(p)] for p in rows), [])
-        out = REV / f"{Path(target).stem}-motion.jpg"
+        out = REV / f"{Path(target).stem}-motion-{rest[0].split(':')[0]}.jpg"
         subprocess.run(["ffmpeg", "-v", "error", "-y", *inputs, "-filter_complex",
                         "".join(f"[{i}]" for i in range(len(rows))) + f"vstack={len(rows)}", str(out)], check=True)
 else:

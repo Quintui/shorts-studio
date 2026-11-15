@@ -30,7 +30,7 @@ python3 scripts/new_short.py <name> [--theme ascii|dark|light|pastel|cursor]   #
 python3 scripts/prep_short.py <name>           # cut + voice −14 LUFS + words + matte + head alpha + shot.json + music bed
 npm run studio                                 # Remotion Studio
 npm run render -- Short<Name>                  # render + QA
-python3 scripts/review.py stills|motion …      # contact sheets for checking frames without watching
+python3 scripts/review.py stills|motion …      # contact sheets for checking frames without watching (each run gets its own file)
 python3 scripts/setup_assets.py                # copy local SFX into public/sfx (once per clone; older styles only)
 bash scripts/setup_fonts.sh                    # copy SF Mono from this Mac into public/fonts (ASCII style; never in git)
 bash scripts/gen-backdrops.sh [name …]         # new vertical landscapes via OpenRouter (~$0.13 each)
@@ -50,7 +50,8 @@ public/shorts/<name>/ speaker.mp4, head_alpha.webm, matte.mp4, words.json, shot.
 examples/          finished edits: cost-math (bright ASCII, the default), streaming (light reference), agent (dark 3D worlds), token-pricing (pastel 3D worlds), research-subagents (cursor)
 public/backdrops/ascii/  the tall film-look landscapes for the ASCII style
 reference/         the reference short + STYLE.md breakdown + frame sheets: the north star for the look
-templates/short/   starter Short.tsx used by new_short.py
+templates/short/   starter Short.tsx used by new_short.py for the older styles
+templates/short-ascii/  starter Short.tsx for the bright ASCII style (the default)
 ```
 
 ## Hard-won rules

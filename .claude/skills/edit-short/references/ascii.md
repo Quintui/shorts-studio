@@ -32,15 +32,20 @@ readable. Everything moves cleanly; the ASCII is the accent, never the content.
    the paper covers him again (14 f), flips into the NEXT section's landscape (10 f) and settles (18 f).
    - `statement={{ lines, accentWord }}`: the paper stops as a band under his chin (`band`, default y 1330) holding
      one thesis line (SF Pro 700, 84 px, the accent word in blue). Hide captions while it's up.
-   - Put cuts on **clip seams**: the paper covers the jump cut. Time `out` so the paper fully covers his face
-     before the seam frame (`out` ≤ seam − 14).
+   - Put cuts on **clip seams**: the paper covers the jump cut. On the way in, a seam anywhere in
+     `[in, in + 16)` is hidden (the card has left by `in`, and the type is opaque until `in + 16`). On the way out,
+     time `out` so the paper fully covers his face before the seam (`out` ≤ seam − 14).
+   - The next section's content can start coming in during the settle (from `cutEnd(cut) − 12`), so the landscape
+     isn't bare for long.
    - Pass `fromScale={landscapeScale(cut.in − section.from, drift, section length)}` so the hand-over doesn't jump.
    - Speaker `full` windows come from `faceRange(cut)`; the next section's content comes in from `cutEnd(cut)`.
    - 1–2 cuts per 30–45 s short, each 1.5–3 s of face. The cut itself is the signature move: don't stack effects on it.
 3. **`SpeakerCard`** wraps the Speaker: the card rises in and sinks out (never pops), hides under a cut's type, and
    leaves for `noFace` stretches. `seams` punches the card on a seam inside a split stretch (a small jump-cut cover).
 4. **`BackdropFlip at`**: one landscape flips into another through type (34 f). Use it on a seam when his face isn't
-   on screen, or to change world between two split stretches.
+   on screen, or to change world between two split stretches. Its canvas covers the whole frame, so when the card is
+   on screen put it in the tree BELOW `SpeakerCard` (with the sections); above the card only when the card is hidden
+   (as in cost-math's no-face stretch).
 5. **`AsciiCaptions words surface y hidden`**: one or two words at a time, SF Pro 700 66 px, fading in and rising;
    numbers decode in SF Mono in the accent. `surface(f)` = `"face"` inside face windows (white on a soft dim) and
    `"light"` elsewhere (ink on a soft light glow). `y(f)` = 1205 in split, ~1660 in no-face stretches.
@@ -93,7 +98,9 @@ readable. Everything moves cleanly; the ASCII is the accent, never the content.
 - [ ] One accent per beat; no ASCII scramble on content; bars solid at true scale.
 - [ ] UI pieces are Tahoe/iOS 26: solid content, glass capsules, SVG icons.
 - [ ] Different backdrop per section; no background edge visible.
-- [ ] No SFX; music bed at `THEME.musicVolume`; QA passed.
+- [ ] No SFX; music bed at `THEME.musicVolume`; QA passed. QA's "local flicker" list: frames where a small element
+      vanished for a frame or two. `npm run render` re-renders those and keeps only what repeats (blinks, a decoding
+      number); look at any frame it still lists.
 
 **QA and the hidden speaker.** `scripts/qa.py` flags frames where the bottom speaker area isn't the speaker. In this
 style that's often on purpose (a cut's type, the statement band, no-face stretches), so list those frames in

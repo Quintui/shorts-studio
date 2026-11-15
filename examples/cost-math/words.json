@@ -1,0 +1,538 @@
+{
+ "duration": 35.08,
+ "clips": [
+  [
+   200.62,
+   205.62
+  ],
+  [
+   29.18,
+   35.64
+  ],
+  [
+   191.18,
+   200.3
+  ],
+  [
+   207.24,
+   221.74
+  ]
+ ],
+ "words": [
+  {
+   "text": "On",
+   "start": 0.0,
+   "end": 0.1
+  },
+  {
+   "text": "the",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "text": "same",
+   "start": 0.12,
+   "end": 0.26
+  },
+  {
+   "text": "tokens,",
+   "start": 0.26,
+   "end": 0.7
+  },
+  {
+   "text": "a",
+   "start": 0.92,
+   "end": 1.14
+  },
+  {
+   "text": "miss",
+   "start": 1.14,
+   "end": 1.44
+  },
+  {
+   "text": "costs",
+   "start": 1.44,
+   "end": 2.14
+  },
+  {
+   "text": "12",
+   "start": 2.14,
+   "end": 2.66
+  },
+  {
+   "text": "and",
+   "start": 2.66,
+   "end": 3.08
+  },
+  {
+   "text": "a",
+   "start": 3.08,
+   "end": 3.34
+  },
+  {
+   "text": "half",
+   "start": 3.34,
+   "end": 3.58
+  },
+  {
+   "text": "times",
+   "start": 3.58,
+   "end": 4.06
+  },
+  {
+   "text": "more",
+   "start": 4.06,
+   "end": 4.34
+  },
+  {
+   "text": "than",
+   "start": 4.34,
+   "end": 4.5
+  },
+  {
+   "text": "a",
+   "start": 4.5,
+   "end": 4.64
+  },
+  {
+   "text": "hit.",
+   "start": 4.64,
+   "end": 4.92
+  },
+  {
+   "text": "Every",
+   "start": 5.1,
+   "end": 5.44
+  },
+  {
+   "text": "time",
+   "start": 5.44,
+   "end": 5.6
+  },
+  {
+   "text": "you",
+   "start": 5.6,
+   "end": 5.74
+  },
+  {
+   "text": "send",
+   "start": 5.74,
+   "end": 5.92
+  },
+  {
+   "text": "a",
+   "start": 5.92,
+   "end": 6.02
+  },
+  {
+   "text": "message,",
+   "start": 6.02,
+   "end": 6.36
+  },
+  {
+   "text": "the",
+   "start": 6.64,
+   "end": 6.8
+  },
+  {
+   "text": "whole",
+   "start": 6.8,
+   "end": 6.98
+  },
+  {
+   "text": "thing",
+   "start": 6.98,
+   "end": 7.28
+  },
+  {
+   "text": "gets",
+   "start": 7.28,
+   "end": 7.64
+  },
+  {
+   "text": "sent",
+   "start": 7.64,
+   "end": 7.94
+  },
+  {
+   "text": "over",
+   "start": 7.94,
+   "end": 8.22
+  },
+  {
+   "text": "again",
+   "start": 8.22,
+   "end": 8.54
+  },
+  {
+   "text": "from",
+   "start": 8.54,
+   "end": 9.22
+  },
+  {
+   "text": "the",
+   "start": 9.22,
+   "end": 9.38
+  },
+  {
+   "text": "top,",
+   "start": 9.38,
+   "end": 9.64
+  },
+  {
+   "text": "and",
+   "start": 9.74,
+   "end": 9.96
+  },
+  {
+   "text": "you",
+   "start": 9.96,
+   "end": 10.06
+  },
+  {
+   "text": "pay",
+   "start": 10.06,
+   "end": 10.26
+  },
+  {
+   "text": "for",
+   "start": 10.26,
+   "end": 10.46
+  },
+  {
+   "text": "the",
+   "start": 10.46,
+   "end": 10.58
+  },
+  {
+   "text": "whole",
+   "start": 10.58,
+   "end": 10.78
+  },
+  {
+   "text": "thing",
+   "start": 10.78,
+   "end": 11.02
+  },
+  {
+   "text": "again.",
+   "start": 11.02,
+   "end": 11.32
+  },
+  {
+   "text": "Saving",
+   "start": 11.5,
+   "end": 11.8
+  },
+  {
+   "text": "something",
+   "start": 11.8,
+   "end": 12.22
+  },
+  {
+   "text": "into",
+   "start": 12.22,
+   "end": 12.56
+  },
+  {
+   "text": "the",
+   "start": 12.56,
+   "end": 12.72
+  },
+  {
+   "text": "cache",
+   "start": 12.72,
+   "end": 13.08
+  },
+  {
+   "text": "actually",
+   "start": 13.08,
+   "end": 13.64
+  },
+  {
+   "text": "costs",
+   "start": 13.64,
+   "end": 13.98
+  },
+  {
+   "text": "a",
+   "start": 13.98,
+   "end": 14.16
+  },
+  {
+   "text": "little",
+   "start": 14.16,
+   "end": 14.36
+  },
+  {
+   "text": "extra,",
+   "start": 14.36,
+   "end": 14.92
+  },
+  {
+   "text": "about",
+   "start": 15.1,
+   "end": 15.7
+  },
+  {
+   "text": "one",
+   "start": 15.7,
+   "end": 15.92
+  },
+  {
+   "text": "and",
+   "start": 15.92,
+   "end": 16.06
+  },
+  {
+   "text": "a",
+   "start": 16.06,
+   "end": 16.18
+  },
+  {
+   "text": "quarter",
+   "start": 16.18,
+   "end": 16.42
+  },
+  {
+   "text": "times",
+   "start": 16.42,
+   "end": 17.1
+  },
+  {
+   "text": "normal.",
+   "start": 17.1,
+   "end": 17.52
+  },
+  {
+   "text": "But",
+   "start": 17.9,
+   "end": 18.12
+  },
+  {
+   "text": "reading",
+   "start": 18.12,
+   "end": 18.32
+  },
+  {
+   "text": "it",
+   "start": 18.32,
+   "end": 18.54
+  },
+  {
+   "text": "back",
+   "start": 18.54,
+   "end": 18.82
+  },
+  {
+   "text": "actually",
+   "start": 18.82,
+   "end": 19.18
+  },
+  {
+   "text": "costs",
+   "start": 19.18,
+   "end": 19.54
+  },
+  {
+   "text": "tenth",
+   "start": 19.54,
+   "end": 19.84
+  },
+  {
+   "text": "of",
+   "start": 19.84,
+   "end": 20.12
+  },
+  {
+   "text": "a",
+   "start": 20.12,
+   "end": 20.2
+  },
+  {
+   "text": "price.",
+   "start": 20.2,
+   "end": 20.48
+  },
+  {
+   "text": "Say",
+   "start": 20.64,
+   "end": 20.88
+  },
+  {
+   "text": "your",
+   "start": 20.88,
+   "end": 21.16
+  },
+  {
+   "text": "app",
+   "start": 21.16,
+   "end": 21.44
+  },
+  {
+   "text": "sends",
+   "start": 21.44,
+   "end": 21.82
+  },
+  {
+   "text": "20,000",
+   "start": 21.82,
+   "end": 22.56
+  },
+  {
+   "text": "tokens",
+   "start": 22.56,
+   "end": 22.9
+  },
+  {
+   "text": "of",
+   "start": 22.9,
+   "end": 23.04
+  },
+  {
+   "text": "instructions",
+   "start": 23.04,
+   "end": 23.48
+  },
+  {
+   "text": "with",
+   "start": 23.48,
+   "end": 23.82
+  },
+  {
+   "text": "every",
+   "start": 23.82,
+   "end": 24.04
+  },
+  {
+   "text": "request,",
+   "start": 24.04,
+   "end": 24.48
+  },
+  {
+   "text": "10,000",
+   "start": 24.54,
+   "end": 25.2
+  },
+  {
+   "text": "times",
+   "start": 25.2,
+   "end": 25.46
+  },
+  {
+   "text": "a",
+   "start": 25.46,
+   "end": 25.68
+  },
+  {
+   "text": "day.",
+   "start": 25.68,
+   "end": 25.84
+  },
+  {
+   "text": "At",
+   "start": 25.84,
+   "end": 26.42
+  },
+  {
+   "text": "3",
+   "start": 26.42,
+   "end": 26.66
+  },
+  {
+   "text": "dollars",
+   "start": 26.66,
+   "end": 26.9
+  },
+  {
+   "text": "per",
+   "start": 26.9,
+   "end": 27.2
+  },
+  {
+   "text": "million",
+   "start": 27.2,
+   "end": 27.46
+  },
+  {
+   "text": "tokens,",
+   "start": 27.46,
+   "end": 27.92
+  },
+  {
+   "text": "that's",
+   "start": 28.16,
+   "end": 28.56
+  },
+  {
+   "text": "about",
+   "start": 28.56,
+   "end": 28.76
+  },
+  {
+   "text": "600",
+   "start": 28.76,
+   "end": 29.26
+  },
+  {
+   "text": "dollars",
+   "start": 29.26,
+   "end": 29.8
+  },
+  {
+   "text": "a",
+   "start": 29.8,
+   "end": 30.08
+  },
+  {
+   "text": "day",
+   "start": 30.08,
+   "end": 30.24
+  },
+  {
+   "text": "just",
+   "start": 30.24,
+   "end": 30.76
+  },
+  {
+   "text": "from",
+   "start": 30.76,
+   "end": 31.18
+  },
+  {
+   "text": "reading",
+   "start": 31.18,
+   "end": 31.56
+  },
+  {
+   "text": "instructions.",
+   "start": 31.56,
+   "end": 32.32
+  },
+  {
+   "text": "With",
+   "start": 32.72,
+   "end": 33.1
+  },
+  {
+   "text": "caching,",
+   "start": 33.1,
+   "end": 33.5
+  },
+  {
+   "text": "it's",
+   "start": 33.82,
+   "end": 34.18
+  },
+  {
+   "text": "about",
+   "start": 34.18,
+   "end": 34.4
+  },
+  {
+   "text": "60.",
+   "start": 34.4,
+   "end": 34.74
+  }
+ ]
+}

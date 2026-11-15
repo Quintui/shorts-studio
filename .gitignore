@@ -15,3 +15,7 @@ public/shorts/*/*.mp3
 public/sfx/*
 !public/sfx/.gitkeep
 assets.config.json
+
+# SF Mono is Apple's font: copied from this Mac by scripts/setup_fonts.sh, never committed
+public/fonts/SF-Mono-*
+__pycache__/

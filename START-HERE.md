@@ -6,10 +6,9 @@
 
 ```
 New video is in input/. Use the find-shorts skill: transcribe it and propose the best shorts.
-After I pick, use cut-short and edit-short to make them. Style: dark worlds (examples/agent),
-unless I say "light", which means the reference style (examples/streaming, reference/),
-or "pastel", which means the pastel worlds style (examples/token-pricing),
-or "cursor", which means the cursor style (examples/research-subagents).
+After I pick, use cut-short and edit-short to make them. Style: the bright ASCII style
+(examples/cost-math, .claude/skills/edit-short/references/ascii.md), unless I say "dark" (examples/agent),
+"light" (examples/streaming, reference/), "pastel" (examples/token-pricing) or "cursor" (examples/research-subagents).
 ```
 
 ## Useful follow-ups

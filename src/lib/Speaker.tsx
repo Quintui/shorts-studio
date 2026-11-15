@@ -23,13 +23,13 @@ export type SpeakerShot = {
 /** Where the top of the head lands in split mode — ~120px above the card. */
 const SPLIT_HEAD_Y = 1292;
 
-const splitPose = (s: SpeakerShot) => {
+export const splitPose = (s: SpeakerShot) => {
   // 0.75 was tuned on 1080p footage: chest-up framing with the head popping out.
   const scale = 0.75 * (1080 / s.srcH);
   return { scale, x: 540 - s.head.x * scale, y: SPLIT_HEAD_Y - s.head.y * scale };
 };
 
-const fullPose = (s: SpeakerShot, push: number) => {
+export const fullPose = (s: SpeakerShot, push: number) => {
   const k = 1080 / s.srcH;
   const scale = (2.0 + 0.12 * push) * k;
   // Keep the face (≈1/6 of frame height below the head top) at y=640 while pushing in.
@@ -51,7 +51,11 @@ export const Speaker: React.FC<{
   cardStyle?: React.CSSProperties;
   /** Override the theme's footage grade (CSS filter). */
   grade?: string;
-}> = ({ shot, fps, full, cardStyle, grade }) => {
+  /** Overshoot punch on layout cuts (off in the ASCII style: the type transitions hide those cuts). */
+  punch?: boolean;
+  /** Extra frames to punch on, e.g. clip seams inside a split window (hides the jump cut in the card). */
+  seams?: number[];
+}> = ({ shot, fps, full, cardStyle, grade, punch: punchOn = true, seams = [] }) => {
   const frame = useCurrentFrame();
   const th = useTheme();
   const card = cardStyle ?? th.card;
@@ -62,7 +66,8 @@ export const Speaker: React.FC<{
   const isFull = Boolean(fullWin);
 
   // Punch on every layout cut: 5 frames of overshoot.
-  const lastCut = Math.max(0, ...full.flatMap(([a, b]) => [a, b]).filter((c) => c <= frame));
+  const cuts = [...(punchOn ? full.flatMap(([a, b]) => [a, b]) : []), ...seams];
+  const lastCut = Math.max(-100, ...cuts.filter((c) => c <= frame));
   const punch = 1 + 0.045 * Math.max(0, 1 - (frame - lastCut) / 5);
 
   const pose = isFull ? fullPose(shot, (frame - fullWin![0]) / Math.max(1, fullWin![1] - fullWin![0])) : splitPose(shot);

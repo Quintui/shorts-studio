@@ -10,8 +10,8 @@ import { GEIST } from "./lib/fonts";
 
 export type Theme = {
   name: string;
-  /** Split-layout backdrop. "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look, "pastel" = Cursor-like painted paper, "cursor" = warm near-black + painted landscape. */
-  background: "grey-grid" | "cream-grid" | "black" | "pastel" | "cursor";
+  /** Split-layout backdrop. "ascii" = the bright ASCII style (default; lib/ascii.tsx draws its own landscapes), "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look, "pastel" = Cursor-like painted paper, "cursor" = warm near-black + painted landscape. */
+  background: "ascii" | "grey-grid" | "cream-grid" | "black" | "pastel" | "cursor";
   /** Settled text colour. */
   ink: string;
   /** Secondary text (labels, mono captions). */
@@ -207,6 +207,39 @@ export const cursor: Theme & {
   grade: "brightness(0.95) contrast(1.05) saturate(0.86) sepia(0.06)",
   grain: 0.05,
   musicVolume: 0.15,
+};
+
+/**
+ * THE BRIGHT ASCII STYLE (default since Nov 2026): Kristian's long-form house look on a tall frame. Subtle film-look
+ * landscapes partly rendered as type, his face turning into paper type and back, SF Pro + SF Mono, ONE accent
+ * (Apple blue), Apple's Liquid Glass used Apple's way, solid readable data. No sound effects: voice + music bed.
+ * The pieces live in lib/ascii.tsx (Landscape, AsciiCut, SpeakerCard, AsciiCaptions, Win, SolidBar…); rules in
+ * .claude/skills/edit-short/references/ascii.md.
+ */
+export const ascii: Theme & { accent: string; label: { primary: string; secondary: string; tertiary: string } } = {
+  name: "ascii",
+  background: "ascii",
+  ink: "#1d1d1f",
+  muted: "rgba(60,60,67,0.62)",
+  revealFrom: "rgba(60,60,67,0.32)",
+  hairline: "rgba(60,60,67,0.12)",
+  marker: "#0A84FF",
+  accent: "#0A84FF",
+  label: { primary: "#1d1d1f", secondary: "rgba(60,60,67,0.62)", tertiary: "rgba(60,60,67,0.32)" },
+  // green and red only carry meaning; everything else is ink + the one accent
+  accents: { violet: "#0A84FF", red: "#e5484d", cyan: "#0A84FF", green: "#28a55f", blue: "#0A84FF", amber: "#0A84FF" },
+  chip: { bg: "#fbfbfc", fg: "#1d1d1f" },
+  node: { border: "rgba(60,60,67,0.2)", bg: "#fbfbfc" },
+  caption: {
+    // AsciiCaptions (lib/ascii.tsx) draws the captions in this style; these keep the old Captions usable.
+    pill: { color: "#1d1d1f", padding: "6px 20px" },
+    full: { color: "#fff" },
+    y: 1205,
+  },
+  card: { borderRadius: 44, boxShadow: "0 50px 110px -30px rgba(20,24,30,.55)", outline: "1.5px solid rgba(255,255,255,.42)", outlineOffset: -1.5 },
+  grade: "contrast(1.07) saturate(1.06) brightness(1.02)",
+  grain: 0,
+  musicVolume: 0.17,
 };
 
 const ThemeContext = createContext<Theme>(light);

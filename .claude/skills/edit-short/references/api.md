@@ -2,6 +2,22 @@
 
 Everything here is imported from `src/lib/*` and `src/theme.ts`. Frames are 1080×1920 @ 30 fps. Coordinates are in px of that frame.
 
+## The bright ASCII style kit (`lib/ascii.tsx`, default style)
+
+The style, its layout and Kristian's rules: `ascii.md`. Reference edit: `examples/cost-math/Short.tsx`.
+
+| | |
+|---|---|
+| `<Section from to backdrop seed calm drift/>` | one landscape (`BACKDROPS.hills/skyline/cloudsea/dawnhill/ridges/meadow`) for a split stretch; `calm` boxes thin the type under content |
+| `AsciiCut cut={{in,out}} shot from to statement? band? fromScale` | a face window: landscape → paper type of his face → face (→ optional statement band) → paper → next landscape. `faceRange(cut)`, `cutEnd(cut)`, `CUT` timings |
+| `<BackdropFlip at from to/>` | one landscape flips into another through type (34 f) |
+| `<SpeakerCard shot cuts noFace? seams?/>` | the Speaker whose card comes in and goes out; hidden in cuts and `noFace` stretches |
+| `<AsciiCaptions words surface y hidden?/>` | captions in the style (`surface(f)`: `"light"` / `"face"`; `y(f)`) |
+| `<Win x y w h title right/>`, `GlassPane`, `Capsule`, `Sym`, `glass()` | Apple's Liquid Glass, Apple's way (Tahoe window, capsules, SVG icons) |
+| `<SolidBar x y length thickness progress color vertical?/>`, `<Glow cx cy rx ry/>` | readable data: solid bars at true scale; a soft light ellipse behind data |
+| `io(f, at, out, rise)` / `useIO`, `<Stream/>`, `<Typed/>`, `<Decode/>` | everything in and out; clean word streaming; typing; the ASCII accent for one key value |
+| `LABEL`, `READ`, `accent()`, `SF`, `MONO`, `GRADE` | label colours, readable colours over a picture, the one accent, fonts, footage grade |
+
 ## Timing (`lib/timing.ts`)
 
 ```ts

@@ -127,3 +127,14 @@ def blank_speaker_frames(fr: list[bytes]) -> list[int]:
         if m < 6 or m > 200 or sd < 2.5:
             out.append(i)
     return out
+
+
+def intended_no_speaker(comp: str) -> set[int]:
+    """Frames where the edit hides the speaker on purpose (the ASCII style's face cuts and no-face stretches),
+    from src/shorts/<name>/qa.json: {"noSpeaker": [[start, end], ...]} (end exclusive). The short whose Short.tsx
+    exports `comp` owns it. Empty if there is no qa.json."""
+    for d in (ROOT / "src" / "shorts").iterdir():
+        tsx, qa = d / "Short.tsx", d / "qa.json"
+        if tsx.exists() and qa.exists() and f"export const {comp}" in tsx.read_text():
+            return {i for a, b in json.loads(qa.read_text()).get("noSpeaker", []) for i in range(a, b)}
+    return set()

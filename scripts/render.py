@@ -14,7 +14,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from _common import ROOT, _diff, blank_speaker_frames, glitch_frames
+from _common import ROOT, _diff, blank_speaker_frames, glitch_frames, intended_no_speaker
 
 comp = sys.argv[1]
 frames_arg = sys.argv[sys.argv.index("--frames") + 1] if "--frames" in sys.argv else None
@@ -46,11 +46,12 @@ remotion(str(work / "audio.wav"), "--codec=wav", *([f"--frames={frames_arg}"] if
 pattern = str(seq / "frame_%05d.jpg")
 start = ["-start_number", str(first)]
 confirmed: set[int] = set()
+hidden = {i - first for i in intended_no_speaker(comp)}  # speaker hidden on purpose (qa.json)
 for attempt in range(3):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-framerate", "30", *start, "-i", pattern, "-vf",
                           "scale=54:96,format=gray", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout
     fr = [raw[i * 54 * 96:(i + 1) * 54 * 96] for i in range(len(raw) // (54 * 96))]
-    bad = sorted((set(glitch_frames(fr)) | set(blank_speaker_frames(fr))) - confirmed)
+    bad = sorted((set(glitch_frames(fr)) | (set(blank_speaker_frames(fr)) - hidden)) - confirmed)
     if not bad:
         break
     print(f"pass {attempt + 1}: re-rendering {len(bad)} suspect frames {bad[:12]}{'…' if len(bad) > 12 else ''}")

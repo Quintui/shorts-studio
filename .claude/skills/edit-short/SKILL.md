@@ -1,13 +1,20 @@
 ---
 name: edit-short
-description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the light reference style, the dark 3D "worlds" style, the pastel 3D "worlds" style or the "cursor" style (warm near-black + painted landscape, from the WebMCP B-rolls), anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
+description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the bright ASCII style (default: Kristian's house look, film-look landscapes partly in type, his face turning into paper type, Apple-style UI, solid data, one Apple-blue accent), or on request the light reference, dark worlds, pastel worlds or cursor style, anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
 ---
 
 # Edit a short
 
 You are the editor. The bar is **"doesn't look AI-generated"**: every beat has a deliberate visual idea tied to what is being said, motion has weight and blur, and the type is bold and composed. Not cards fading in on a flat page.
 
-Before building, read:
+**The default style is the bright ASCII style** (Kristian's house look, the same as his long-form videos). Use it unless he names another style. Before building it, read:
+- `references/ascii.md`: the look, the layout, the pieces, his rules (in his words) and the checklist
+- `examples/cost-math/Short.tsx` (and watch-by-frames its `preview.mp4`): the reference edit in this style
+- `src/lib/ascii.tsx`: the kit (Section, AsciiCut, SpeakerCard, AsciiCaptions, Win, SolidBar, Glow, Stream, Decode, io)
+
+The rest of this skill (storyboard → build → review → hand over) applies to every style; where the ASCII style differs, `references/ascii.md` wins (no SFX, no Emphasis titles, no `Backdrop`/`Captions`, face windows are `AsciiCut`s).
+
+For one of the older styles, read instead:
 - `reference/STYLE.md`, and look at 2–3 sheets in `reference/frames/`
 - the example closest to the requested style:
   - `examples/streaming/Short.tsx`: **light reference style** (grid paper, black type, chips, diagrams, UI mockups, red marker circles)
@@ -27,9 +34,9 @@ python3 -c "import json;d=json.load(open('public/shorts/<name>/words.json'));pri
 
 Then plan:
 - **Beats:** one visual idea per 1.5–4 s of speech. Name the visual metaphor for each: what does this sentence *look like*? (spinner + "is it stuck?" chips; a tangle of tools snapping into a straight line; stairs rising for "predefined steps").
-- **Full-screen windows (2–3 per short):**
-  - Put them on emotional/contrarian lines and on **clip seams**, because the layout cut hides the jump cut.
-  - Each gets 1–2 **Emphasis** titles in ALL CAPS ("WRONG SHAPE", "FEELS DIFFERENT").
+- **Face windows** (ASCII style: 1–2 `AsciiCut`s per short; older styles: 2–3 full-screen windows):
+  - Put them on emotional/contrarian lines and on **clip seams**, because the cut hides the jump cut.
+  - ASCII style: an optional `statement` on the paper band under his chin (one thesis line, one blue word). Older styles: 1–2 **Emphasis** titles in ALL CAPS ("WRONG SHAPE", "FEELS DIFFERENT").
   - Keep each 2–5 s.
 - **Hook:** frames 0–60 must be visually busy and on-message. No slow fades in.
 - **Ending:** land the payoff line with the biggest type of the short, and hold ~0.8 s after speech.
@@ -39,12 +46,13 @@ Then plan:
 Edit `src/shorts/<name>/Short.tsx` (scaffolded from `templates/short/`). Rules:
 
 - **Anchor everything to words:** `A("spinning wheel")`, `A("workflow", 2)` for the 3rd occurrence. Phrases are case- and punctuation-insensitive. `A()` throws if a phrase isn't found, so typos fail loudly. Offsets like `A("tools") + 6` are fine.
-- **Reveal headline words on their spoken frame** with `<W at={A("word")}>` (grey/dark → ink). Stack lines at contrasting sizes, mixing `heavy()` and `serif()`.
-- **Motion has blur.** Use `fly()`/`flyIO()` (velocity-based blur) for entrances and exits, `Draw` for lines that draw on, and `RedCircle` for callouts. In worlds, the camera blur comes from `cameraBlur`.
+- **Reveal headline words on their spoken frame.** ASCII style: SF Pro 700 headlines, SF Mono numbers, one blue word. Older styles: `<W at={A("word")}>` (grey/dark → ink), stacking `heavy()` and `serif()`.
+- **Motion has weight.** ASCII style: `io()`/`useIO` (fade + rise + soft blur), bars and rules that draw on, `Stream` for words; the type transitions carry the big moves. Older styles: `fly()`/`flyIO()` (velocity-based blur), `Draw`, `RedCircle`; in worlds the camera blur comes from `cameraBlur`.
 - **Never leave a beat static for >1.5 s.** Something should drift, pulse, type, travel along a path, or the camera should move. If the stills review shows an empty frame during speech, fill it (a serif title of the current phrase works well, e.g. "for example,").
 - **Keep important content in y 120–1150** in split layout. The caption sits at ~1205, and the speaker card plus head take y ≥ 1290.
-- **One accent per scene/world.** Colours come from the theme (`useTheme()` / `THEME.accents`). Don't hard-code new palettes into a short. Extend `src/theme.ts` instead.
-- **Sound:**
+- **One accent per scene/world.** Colours come from the theme (`useTheme()` / `THEME.accents`; in the ASCII style `accent(...)` and `READ`/`LABEL` from `lib/ascii.tsx`). Don't hard-code new palettes into a short. Extend `src/theme.ts` instead.
+- **Everything comes in and goes out** (all styles, Kristian's rule): no element appears or vanishes on a cut; each enters and leaves over 8–12 frames.
+- **Sound:** ASCII style: voice + music bed only, **no sound effects** (Kristian: "I don't like sound of it"). Older styles:
   - a whoosh (`whoosh.mp3`, ~0.28) 3 frames before every layout cut
   - `whoosh-fast` / `whoosh-cinematic` on camera flights
   - `pop-light` on chips and reveals (0.2–0.35)

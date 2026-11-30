@@ -15,3 +15,6 @@ public/shorts/*/*.mp3
 public/sfx/*
 !public/sfx/.gitkeep
 assets.config.json
+
+# Apple fonts (copied by scripts/setup_assets.py, never committed)
+public/fonts/*.otf

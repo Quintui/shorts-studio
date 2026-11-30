@@ -1,0 +1,12 @@
+{
+  "common": "Shot on medium-format film, Kodak Portra 400, soft natural light, low contrast, muted desaturated colours, gentle haze, quiet and minimal, photorealistic, no people, no buildings, no text, no watermark. Tall 9:16 portrait frame: calm empty sky in the upper half for type, the land in the lower third.",
+  "prompts": {
+    "hills": "Gently rolling grass hills under a pale, hazy blue sky with a few soft clouds, diffused late-morning light.",
+    "dawnhill": "A single smooth grassy hill at dawn, the sun just below the ridge giving a faint warm rim of light, pale peach-to-dusty-blue gradient sky, the near slope in soft shadow.",
+    "cloudsea": "A sea of soft clouds seen from just above, early morning, muted sage green and warm cream tones, the sky above fading to a pale grey-green.",
+    "meadow": "A misty meadow, tall grass softly out of focus in the foreground, light fog, pale overcast sky, muted greens and greys.",
+    "ridges": "Layers of distant mountain ridges dissolving into atmospheric haze, pale blue-grey tones, very soft, a faint warm glow near the horizon.",
+    "skyline": "Mostly sky: soft wispy clouds over a faint low horizon of hills, pale muted blue and warm cream, overcast soft light."
+  },
+  "softCommon": "For a backdrop that will be thrown far out of focus (19 Nov 2026 soft look), so only colour and light matter: one clear dark mass (a hill, a tree line, a bank of flowers, a ridge) filling the lower third to half, against a luminous sky with a smooth two- or three-colour gradient. Rich but gentle colour, not neon. Soft natural light, photographic, shot on film, no people, no buildings, no text, no watermark. Wide 16:9."
+}

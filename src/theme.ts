@@ -11,7 +11,7 @@ import { GEIST } from "./lib/fonts";
 export type Theme = {
   name: string;
   /** Split-layout backdrop. "grey-grid"/"cream-grid" = reference paper look, "black" = worlds look, "pastel" = Cursor-like painted paper, "cursor" = warm near-black + painted landscape. */
-  background: "grey-grid" | "cream-grid" | "black" | "pastel" | "cursor";
+  background: "grey-grid" | "cream-grid" | "black" | "pastel" | "cursor" | "bright";
   /** Settled text colour. */
   ink: string;
   /** Secondary text (labels, mono captions). */
@@ -207,6 +207,29 @@ export const cursor: Theme & {
   grade: "brightness(0.95) contrast(1.05) saturate(0.86) sepia(0.06)",
   grain: 0.05,
   musicVolume: 0.15,
+};
+
+/**
+ * Bright ASCII: the long-form house style (assistant-ui edit, Nov 2026) for shorts. His dark room full-frame with white
+ * SF type behind him, ASCII sweeps into pale portrait landscapes holding flat Bright UI windows, Apple blue as the one
+ * accent, SF Pro + SF Mono. Kit: lib/bright.tsx (+ lib/ascii/). Captions and the speaker card live in the kit.
+ */
+export const bright: Theme = {
+  name: "bright",
+  background: "bright",
+  ink: "#1d1d1f",
+  muted: "#66666b",
+  revealFrom: "rgba(29,29,31,0.18)",
+  hairline: "rgba(0,0,0,0.08)",
+  marker: "#0A84FF",
+  accents: { violet: "#7a35e6", red: "#e5484d", cyan: "#0A84FF", green: "#28a55f", blue: "#0A84FF", amber: "#c99536" },
+  chip: { bg: "#fbfbf9", fg: "#1d1d1f" },
+  node: { border: "rgba(0,0,0,0.13)", bg: "#fbfbf9" },
+  caption: { pill: {}, full: FULL_CAPTION, y: 1330 },
+  card: {},
+  grade: "contrast(1.07) saturate(1.06) brightness(1.02)",
+  grain: 0,
+  musicVolume: 0.16,
 };
 
 const ThemeContext = createContext<Theme>(light);

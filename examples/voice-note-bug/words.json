@@ -1,0 +1,691 @@
+{
+ "duration": 42.64,
+ "clips": [
+  [
+   0.0,
+   10.4
+  ],
+  [
+   291.04,
+   301.4
+  ],
+  [
+   301.82,
+   310.04
+  ],
+  [
+   380.54,
+   387.08
+  ],
+  [
+   387.44,
+   392.56
+  ],
+  [
+   10.46,
+   12.46
+  ]
+ ],
+ "words": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "I",
+   "start": 0.12,
+   "end": 0.22
+  },
+  {
+   "text": "sent",
+   "start": 0.22,
+   "end": 0.44
+  },
+  {
+   "text": "this",
+   "start": 0.44,
+   "end": 0.66
+  },
+  {
+   "text": "quick",
+   "start": 0.66,
+   "end": 0.92
+  },
+  {
+   "text": "note",
+   "start": 0.92,
+   "end": 1.22
+  },
+  {
+   "text": "to",
+   "start": 1.22,
+   "end": 1.52
+  },
+  {
+   "text": "my",
+   "start": 1.52,
+   "end": 1.72
+  },
+  {
+   "text": "agent",
+   "start": 1.72,
+   "end": 2.12
+  },
+  {
+   "text": "and",
+   "start": 2.12,
+   "end": 2.7
+  },
+  {
+   "text": "that's",
+   "start": 2.7,
+   "end": 2.98
+  },
+  {
+   "text": "it.",
+   "start": 2.98,
+   "end": 3.18
+  },
+  {
+   "text": "It",
+   "start": 3.32,
+   "end": 3.42
+  },
+  {
+   "text": "launched",
+   "start": 3.42,
+   "end": 3.7
+  },
+  {
+   "text": "an",
+   "start": 3.7,
+   "end": 3.88
+  },
+  {
+   "text": "app",
+   "start": 3.88,
+   "end": 4.16
+  },
+  {
+   "text": "somewhere",
+   "start": 4.16,
+   "end": 5.0
+  },
+  {
+   "text": "in",
+   "start": 5.0,
+   "end": 5.34
+  },
+  {
+   "text": "the",
+   "start": 5.34,
+   "end": 5.46
+  },
+  {
+   "text": "cloud.",
+   "start": 5.46,
+   "end": 5.84
+  },
+  {
+   "text": "It",
+   "start": 6.04,
+   "end": 6.16
+  },
+  {
+   "text": "took",
+   "start": 6.16,
+   "end": 6.28
+  },
+  {
+   "text": "a",
+   "start": 6.28,
+   "end": 6.4
+  },
+  {
+   "text": "screenshot,",
+   "start": 6.4,
+   "end": 6.82
+  },
+  {
+   "text": "found",
+   "start": 7.08,
+   "end": 7.32
+  },
+  {
+   "text": "an",
+   "start": 7.32,
+   "end": 7.52
+  },
+  {
+   "text": "actual",
+   "start": 7.52,
+   "end": 7.8
+  },
+  {
+   "text": "issue",
+   "start": 7.8,
+   "end": 8.26
+  },
+  {
+   "text": "and",
+   "start": 8.26,
+   "end": 8.74
+  },
+  {
+   "text": "reported",
+   "start": 8.74,
+   "end": 9.12
+  },
+  {
+   "text": "that",
+   "start": 9.12,
+   "end": 9.34
+  },
+  {
+   "text": "issue",
+   "start": 9.34,
+   "end": 9.68
+  },
+  {
+   "text": "back",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "text": "to",
+   "start": 9.92,
+   "end": 10.1
+  },
+  {
+   "text": "me.",
+   "start": 10.1,
+   "end": 10.3
+  },
+  {
+   "text": "And",
+   "start": 10.44,
+   "end": 10.88
+  },
+  {
+   "text": "here",
+   "start": 10.88,
+   "end": 11.08
+  },
+  {
+   "text": "I",
+   "start": 11.08,
+   "end": 11.36
+  },
+  {
+   "text": "attached",
+   "start": 11.36,
+   "end": 11.88
+  },
+  {
+   "text": "a",
+   "start": 11.88,
+   "end": 12.16
+  },
+  {
+   "text": "voice",
+   "start": 12.16,
+   "end": 12.4
+  },
+  {
+   "text": "note",
+   "start": 12.4,
+   "end": 12.68
+  },
+  {
+   "text": "saying",
+   "start": 12.68,
+   "end": 13.38
+  },
+  {
+   "text": "that",
+   "start": 13.38,
+   "end": 13.78
+  },
+  {
+   "text": "we",
+   "start": 14.18,
+   "end": 14.44
+  },
+  {
+   "text": "had",
+   "start": 14.44,
+   "end": 14.64
+  },
+  {
+   "text": "an",
+   "start": 14.64,
+   "end": 14.84
+  },
+  {
+   "text": "issue",
+   "start": 14.84,
+   "end": 15.1
+  },
+  {
+   "text": "inside",
+   "start": 15.1,
+   "end": 15.36
+  },
+  {
+   "text": "of",
+   "start": 15.36,
+   "end": 15.52
+  },
+  {
+   "text": "our",
+   "start": 15.52,
+   "end": 15.72
+  },
+  {
+   "text": "sidebar",
+   "start": 15.72,
+   "end": 16.26
+  },
+  {
+   "text": "where",
+   "start": 16.76,
+   "end": 17.02
+  },
+  {
+   "text": "the",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "text": "icon",
+   "start": 17.3,
+   "end": 17.66
+  },
+  {
+   "text": "was",
+   "start": 17.66,
+   "end": 17.96
+  },
+  {
+   "text": "overlapping",
+   "start": 17.96,
+   "end": 18.62
+  },
+  {
+   "text": "with",
+   "start": 18.62,
+   "end": 19.04
+  },
+  {
+   "text": "the",
+   "start": 19.04,
+   "end": 19.2
+  },
+  {
+   "text": "actual",
+   "start": 19.2,
+   "end": 19.56
+  },
+  {
+   "text": "text",
+   "start": 19.56,
+   "end": 20.36
+  },
+  {
+   "text": "here.",
+   "start": 20.36,
+   "end": 20.66
+  },
+  {
+   "text": "And",
+   "start": 20.8,
+   "end": 20.96
+  },
+  {
+   "text": "here",
+   "start": 20.96,
+   "end": 21.1
+  },
+  {
+   "text": "the",
+   "start": 21.1,
+   "end": 21.26
+  },
+  {
+   "text": "agent",
+   "start": 21.26,
+   "end": 21.54
+  },
+  {
+   "text": "actually",
+   "start": 21.54,
+   "end": 21.86
+  },
+  {
+   "text": "attached",
+   "start": 21.86,
+   "end": 22.38
+  },
+  {
+   "text": "the",
+   "start": 22.38,
+   "end": 22.82
+  },
+  {
+   "text": "screenshot.",
+   "start": 22.82,
+   "end": 23.32
+  },
+  {
+   "text": "You",
+   "start": 23.6,
+   "end": 23.88
+  },
+  {
+   "text": "can",
+   "start": 23.88,
+   "end": 23.98
+  },
+  {
+   "text": "actually",
+   "start": 23.98,
+   "end": 24.16
+  },
+  {
+   "text": "see",
+   "start": 24.16,
+   "end": 24.5
+  },
+  {
+   "text": "that",
+   "start": 24.5,
+   "end": 24.72
+  },
+  {
+   "text": "there",
+   "start": 24.72,
+   "end": 25.08
+  },
+  {
+   "text": "is",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "text": "an",
+   "start": 25.24,
+   "end": 25.36
+  },
+  {
+   "text": "issue.",
+   "start": 25.36,
+   "end": 25.68
+  },
+  {
+   "text": "And",
+   "start": 25.86,
+   "end": 26.1
+  },
+  {
+   "text": "from",
+   "start": 26.1,
+   "end": 26.24
+  },
+  {
+   "text": "here,",
+   "start": 26.24,
+   "end": 26.42
+  },
+  {
+   "text": "you",
+   "start": 26.48,
+   "end": 26.54
+  },
+  {
+   "text": "can",
+   "start": 26.54,
+   "end": 26.66
+  },
+  {
+   "text": "just",
+   "start": 26.66,
+   "end": 26.88
+  },
+  {
+   "text": "ask",
+   "start": 26.88,
+   "end": 27.24
+  },
+  {
+   "text": "it",
+   "start": 27.24,
+   "end": 27.42
+  },
+  {
+   "text": "to",
+   "start": 27.42,
+   "end": 27.88
+  },
+  {
+   "text": "go",
+   "start": 27.88,
+   "end": 28.24
+  },
+  {
+   "text": "and",
+   "start": 28.24,
+   "end": 28.5
+  },
+  {
+   "text": "build",
+   "start": 28.5,
+   "end": 28.74
+  },
+  {
+   "text": "it.",
+   "start": 28.74,
+   "end": 28.92
+  },
+  {
+   "text": "It",
+   "start": 28.92,
+   "end": 29.14
+  },
+  {
+   "text": "went",
+   "start": 29.14,
+   "end": 29.36
+  },
+  {
+   "text": "into",
+   "start": 29.36,
+   "end": 29.72
+  },
+  {
+   "text": "the",
+   "start": 29.72,
+   "end": 29.88
+  },
+  {
+   "text": "planning",
+   "start": 29.88,
+   "end": 30.14
+  },
+  {
+   "text": "stage.",
+   "start": 30.14,
+   "end": 30.54
+  },
+  {
+   "text": "We",
+   "start": 30.86,
+   "end": 31.38
+  },
+  {
+   "text": "got",
+   "start": 31.38,
+   "end": 31.54
+  },
+  {
+   "text": "our",
+   "start": 31.54,
+   "end": 31.76
+  },
+  {
+   "text": "plan.",
+   "start": 31.76,
+   "end": 32.12
+  },
+  {
+   "text": "I",
+   "start": 32.42,
+   "end": 32.94
+  },
+  {
+   "text": "approved",
+   "start": 32.94,
+   "end": 33.24
+  },
+  {
+   "text": "this",
+   "start": 33.24,
+   "end": 33.42
+  },
+  {
+   "text": "plan.",
+   "start": 33.42,
+   "end": 33.76
+  },
+  {
+   "text": "It",
+   "start": 33.96,
+   "end": 34.24
+  },
+  {
+   "text": "went",
+   "start": 34.24,
+   "end": 34.46
+  },
+  {
+   "text": "into",
+   "start": 34.46,
+   "end": 34.82
+  },
+  {
+   "text": "the",
+   "start": 34.82,
+   "end": 34.98
+  },
+  {
+   "text": "building.",
+   "start": 34.98,
+   "end": 35.32
+  },
+  {
+   "text": "Then",
+   "start": 35.52,
+   "end": 35.7
+  },
+  {
+   "text": "I",
+   "start": 35.7,
+   "end": 35.78
+  },
+  {
+   "text": "just",
+   "start": 35.78,
+   "end": 36.08
+  },
+  {
+   "text": "fixed",
+   "start": 36.08,
+   "end": 36.76
+  },
+  {
+   "text": "an",
+   "start": 36.76,
+   "end": 37.0
+  },
+  {
+   "text": "actual",
+   "start": 37.0,
+   "end": 37.26
+  },
+  {
+   "text": "issue.",
+   "start": 37.26,
+   "end": 37.78
+  },
+  {
+   "text": "And",
+   "start": 38.1,
+   "end": 38.44
+  },
+  {
+   "text": "in",
+   "start": 38.44,
+   "end": 38.58
+  },
+  {
+   "text": "the",
+   "start": 38.58,
+   "end": 38.68
+  },
+  {
+   "text": "review",
+   "start": 38.68,
+   "end": 38.94
+  },
+  {
+   "text": "stage,",
+   "start": 38.94,
+   "end": 39.28
+  },
+  {
+   "text": "everything",
+   "start": 39.52,
+   "end": 39.94
+  },
+  {
+   "text": "looked",
+   "start": 39.94,
+   "end": 40.24
+  },
+  {
+   "text": "fine.",
+   "start": 40.24,
+   "end": 40.54
+  },
+  {
+   "text": "And",
+   "start": 40.76,
+   "end": 41.02
+  },
+  {
+   "text": "that's",
+   "start": 41.02,
+   "end": 41.18
+  },
+  {
+   "text": "the",
+   "start": 41.18,
+   "end": 41.24
+  },
+  {
+   "text": "idea",
+   "start": 41.24,
+   "end": 41.34
+  },
+  {
+   "text": "behind",
+   "start": 41.34,
+   "end": 41.6
+  },
+  {
+   "text": "MasterFactory.",
+   "start": 41.6,
+   "end": 42.34
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+  "clips": [
+    [88.04, 93.78, "cold open: So the question is what happens when you put those agents somewhere in the cloud on a shared board?"],
+    [95.66, 104.74, "You connect a GitHub repo and the work just flows through five different stages. So intake, planning, building, reviewing, and then done."],
+    [109.40, 123.66, "So when the task is planning, your agent just reads your code base, asks questions... It won't write a single line of code. Then you just approve that plan or decline it."],
+    [127.02, 131.42, "So in building stage, coding agent just spins up its own cloud sandbox,"],
+    [135.84, 150.30, "Then it just writes code, solves an issue, and opens a pull request. Then the task moves into a review stage... give you a preview link."]
+  ],
+  "music": { "offset": 2400 }
+}

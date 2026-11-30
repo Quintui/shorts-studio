@@ -1,6 +1,6 @@
 ---
 name: edit-short
-description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the light reference style, the dark 3D "worlds" style, the pastel 3D "worlds" style or the "cursor" style (warm near-black + painted landscape, from the WebMCP B-rolls), anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
+description: Design, build, render and QA the Remotion edit for a prepared short (src/shorts/<name>/Short.tsx) in the bright ASCII house style (the default), the light reference style, the dark 3D "worlds" style, the pastel 3D "worlds" style or the "cursor" style (warm near-black + painted landscape, from the WebMCP B-rolls), anchoring every animation to spoken words. Use after cut-short has produced public/shorts/<name>/, or when the user asks to change, restyle or re-render a short.
 ---
 
 # Edit a short
@@ -10,6 +10,7 @@ You are the editor. The bar is **"doesn't look AI-generated"**: every beat has a
 Before building, read:
 - `reference/STYLE.md`, and look at 2–3 sheets in `reference/frames/`
 - the example closest to the requested style:
+  - `examples/close-the-lid`, `examples/voice-note-bug`, `examples/five-stages` + `references/bright.md`: **bright ASCII style, the default** (the long-form house style: his footage turning to type, pale portrait landscapes, flat Bright UI, white type behind his head, the wide card with his head popping out; kit in `src/lib/bright.tsx`). Use it unless the user names another style.
   - `examples/streaming/Short.tsx`: **light reference style** (grid paper, black type, chips, diagrams, UI mockups, red marker circles)
   - `examples/agent/Short.tsx`: **dark worlds style** (one continuous 3D camera through SVG worlds, one accent per world)
   - `examples/token-pricing/Short.tsx`: **pastel worlds style** (the same camera on Cursor-like pastel paper, app windows, soft-filled blocks; kit in `src/lib/pastel.tsx`)

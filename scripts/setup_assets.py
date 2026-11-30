@@ -58,3 +58,17 @@ if music and not Path(music).expanduser().exists():
 print(f"copied {len(cfg.get('sfx', {})) - len([m for m in missing if not m.startswith('music ')])} effects into public/sfx/")
 for m in missing:
     print("  missing:", m)
+
+# SF Mono for the bright style's ASCII engine and labels (Apple's font: copied from this Mac, never committed).
+fonts = ROOT / "public" / "fonts"
+fonts.mkdir(parents=True, exist_ok=True)
+font_dirs = [Path("/Library/Fonts"), Path.home() / "Library/Fonts", Path("/System/Applications/Utilities/Terminal.app/Contents/Resources/Fonts")]
+for weight, fallback in (("Regular", None), ("Medium", None), ("Semibold", "Bold")):
+    for name in (weight, fallback):
+        src = next((d / f"SF-Mono-{name}.otf" for d in font_dirs if name and (d / f"SF-Mono-{name}.otf").exists()), None)
+        if src:
+            shutil.copy(src, fonts / f"SF-Mono-{weight}.otf")
+            print(f"font: SF-Mono-{weight}.otf ← {src}")
+            break
+    else:
+        print(f"font: SF-Mono-{weight}.otf not found (the bright style falls back to Menlo)")

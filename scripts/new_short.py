@@ -1,8 +1,8 @@
 """Scaffold a new short and register it.
 
-usage: python3 scripts/new_short.py <name> [--theme light|dark|pastel|cursor]
+usage: python3 scripts/new_short.py <name> [--theme bright|light|dark|pastel|cursor]   (default: bright)
 
-Creates src/shorts/<name>/{Short.tsx, clips.json} from templates/short/ and adds it
+Creates src/shorts/<name>/{Short.tsx, clips.json} from templates/short-bright/ (bright) or templates/short/ and adds it
 to src/shorts/index.ts. Composition id = "Short" + PascalCase(name).
 """
 import re
@@ -11,9 +11,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 name = sys.argv[1]
-theme = sys.argv[sys.argv.index("--theme") + 1] if "--theme" in sys.argv else "dark"
-if theme not in ("light", "dark", "pastel", "cursor"):
-    raise SystemExit("--theme must be light, dark, pastel or cursor")
+theme = sys.argv[sys.argv.index("--theme") + 1] if "--theme" in sys.argv else "bright"
+if theme not in ("bright", "light", "dark", "pastel", "cursor"):
+    raise SystemExit("--theme must be bright, light, dark, pastel or cursor")
 if not re.fullmatch(r"[a-z][a-z0-9-]*", name):
     raise SystemExit("name: lowercase letters, digits, dashes (e.g. slow-apps-feel-fast)")
 pascal = "".join(p.capitalize() for p in name.split("-"))
@@ -22,7 +22,7 @@ d = ROOT / "src" / "shorts" / name
 if d.exists():
     raise SystemExit(f"{d} already exists")
 d.mkdir(parents=True)
-tpl = (ROOT / "templates" / "short" / "Short.tsx").read_text()
+tpl = (ROOT / "templates" / ("short-bright" if theme == "bright" else "short") / "Short.tsx").read_text()
 (d / "Short.tsx").write_text(tpl.replace("__NAME__", name).replace("__THEME__", theme).replace("ShortTemplate", comp_id))
 (d / "clips.json").write_text('{\n  "clips": [\n    [0.0, 5.0, "replace with real source in/out seconds"]\n  ],\n  "music": {"offset": 600}\n}\n')
 # placeholders so the project bundles before prep_short.py has run (prep overwrites them)

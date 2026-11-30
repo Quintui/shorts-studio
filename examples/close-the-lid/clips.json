@@ -1,0 +1,10 @@
+{
+  "clips": [
+    [58.62, 71.40, "So normally I would use Claude Code or T3 Code... the moment I close the lid, everything just stops. ...it gets even trickier. (drops: because nobody can see what my agents are doing. So)"],
+    [74.60, 82.76, "Nobody can actually get into the thread and see why this agent made a certain call or steer it into a better direction."],
+    [88.04, 93.78, "So the question is what happens when you put those agents somewhere in the cloud on a shared board?"],
+    [595.30, 614.32, "I think that the future of agents is a cloud agent where you have a shared board with your team... not just on your laptop where you're working alone."],
+    [614.80, 616.22, "Mastra Factory is open source."]
+  ],
+  "music": { "offset": 600 }
+}

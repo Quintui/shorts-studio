@@ -1,0 +1,11 @@
+{
+  "clips": [
+    [0.00, 10.40, "cold open: So I sent this quick note to my agent... reported that issue back to me."],
+    [291.04, 301.40, "And here I attached a voice note saying that we had an issue inside of our sidebar where the icon was overlapping with the actual text here."],
+    [301.82, 310.04, "And here the agent actually attached the screenshot. I can actually see that there is an issue. And from here, I can just ask it to go and build it."],
+    [380.54, 387.08, "It went into the planning stage. We got our plan. I approved this plan. It went into the building."],
+    [387.44, 392.56, "Then it just fixed an actual issue. And in the review stage, everything looked fine. (drops: because it's a very simple issue)"],
+    [10.46, 12.46, "And that's the idea behind Mastra Factory."]
+  ],
+  "music": { "offset": 1200 }
+}

@@ -53,7 +53,7 @@ The `In → Out` points in the plan are *proposals* from Whisper timings. Say so
 
 Summarise the top picks in chat (title, length, one-line why), link `work/shorts-plan.md`, and ask:
 - which short(s) to make first
-- light reference, dark worlds, pastel worlds or cursor style (see `reference/STYLE.md` and `examples/`)
+- the style: bright ASCII by default (the house style); dark worlds, light reference, pastel worlds or cursor only if they ask (see `examples/`)
 - whether they have B-roll for the ones that need it
 
 Then continue with the **cut-short** skill.

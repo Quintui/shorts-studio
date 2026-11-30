@@ -1,0 +1,762 @@
+{
+ "duration": 47.12,
+ "clips": [
+  [
+   58.62,
+   71.4
+  ],
+  [
+   74.6,
+   82.76
+  ],
+  [
+   88.04,
+   93.78
+  ],
+  [
+   595.3,
+   614.32
+  ],
+  [
+   614.8,
+   616.22
+  ]
+ ],
+ "words": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "text": "normally,",
+   "start": 0.18,
+   "end": 0.5
+  },
+  {
+   "text": "I",
+   "start": 0.58,
+   "end": 0.68
+  },
+  {
+   "text": "would",
+   "start": 0.68,
+   "end": 0.8
+  },
+  {
+   "text": "use",
+   "start": 0.8,
+   "end": 0.96
+  },
+  {
+   "text": "something",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "text": "like",
+   "start": 1.2,
+   "end": 1.4
+  },
+  {
+   "text": "Cloud",
+   "start": 1.4,
+   "end": 1.6
+  },
+  {
+   "text": "Code",
+   "start": 1.6,
+   "end": 1.84
+  },
+  {
+   "text": "or",
+   "start": 1.84,
+   "end": 2.1
+  },
+  {
+   "text": "T3",
+   "start": 2.1,
+   "end": 2.52
+  },
+  {
+   "text": "Code.",
+   "start": 2.52,
+   "end": 2.84
+  },
+  {
+   "text": "But",
+   "start": 3.0,
+   "end": 3.16
+  },
+  {
+   "text": "the",
+   "start": 3.16,
+   "end": 3.24
+  },
+  {
+   "text": "catch",
+   "start": 3.24,
+   "end": 3.4
+  },
+  {
+   "text": "is",
+   "start": 3.4,
+   "end": 3.52
+  },
+  {
+   "text": "that",
+   "start": 3.52,
+   "end": 3.76
+  },
+  {
+   "text": "those",
+   "start": 3.76,
+   "end": 4.24
+  },
+  {
+   "text": "agents",
+   "start": 4.24,
+   "end": 4.66
+  },
+  {
+   "text": "live",
+   "start": 4.66,
+   "end": 5.44
+  },
+  {
+   "text": "on",
+   "start": 5.44,
+   "end": 5.68
+  },
+  {
+   "text": "my",
+   "start": 5.68,
+   "end": 5.84
+  },
+  {
+   "text": "laptop.",
+   "start": 5.84,
+   "end": 6.2
+  },
+  {
+   "text": "So",
+   "start": 6.46,
+   "end": 6.68
+  },
+  {
+   "text": "the",
+   "start": 6.68,
+   "end": 7.0
+  },
+  {
+   "text": "moment",
+   "start": 7.0,
+   "end": 7.22
+  },
+  {
+   "text": "I",
+   "start": 7.22,
+   "end": 7.44
+  },
+  {
+   "text": "close",
+   "start": 7.44,
+   "end": 7.96
+  },
+  {
+   "text": "the",
+   "start": 7.96,
+   "end": 8.4
+  },
+  {
+   "text": "lid,",
+   "start": 8.4,
+   "end": 8.64
+  },
+  {
+   "text": "everything",
+   "start": 9.02,
+   "end": 9.34
+  },
+  {
+   "text": "just",
+   "start": 9.34,
+   "end": 9.6
+  },
+  {
+   "text": "stops.",
+   "start": 9.6,
+   "end": 10.04
+  },
+  {
+   "text": "And",
+   "start": 10.24,
+   "end": 10.38
+  },
+  {
+   "text": "if",
+   "start": 10.38,
+   "end": 10.48
+  },
+  {
+   "text": "you're",
+   "start": 10.48,
+   "end": 10.6
+  },
+  {
+   "text": "working",
+   "start": 10.6,
+   "end": 10.84
+  },
+  {
+   "text": "with",
+   "start": 10.84,
+   "end": 11.0
+  },
+  {
+   "text": "a",
+   "start": 11.0,
+   "end": 11.1
+  },
+  {
+   "text": "team,",
+   "start": 11.1,
+   "end": 11.3
+  },
+  {
+   "text": "it",
+   "start": 11.3,
+   "end": 11.5
+  },
+  {
+   "text": "gets",
+   "start": 11.5,
+   "end": 11.8
+  },
+  {
+   "text": "even",
+   "start": 11.8,
+   "end": 12.16
+  },
+  {
+   "text": "trickier.",
+   "start": 12.16,
+   "end": 12.66
+  },
+  {
+   "text": "Nobody",
+   "start": 12.8,
+   "end": 12.98
+  },
+  {
+   "text": "can",
+   "start": 12.98,
+   "end": 13.18
+  },
+  {
+   "text": "actually",
+   "start": 13.18,
+   "end": 13.42
+  },
+  {
+   "text": "get",
+   "start": 13.42,
+   "end": 13.74
+  },
+  {
+   "text": "into",
+   "start": 13.74,
+   "end": 14.08
+  },
+  {
+   "text": "the",
+   "start": 14.08,
+   "end": 14.26
+  },
+  {
+   "text": "threat",
+   "start": 14.26,
+   "end": 14.6
+  },
+  {
+   "text": "and",
+   "start": 14.6,
+   "end": 14.94
+  },
+  {
+   "text": "see",
+   "start": 14.94,
+   "end": 15.28
+  },
+  {
+   "text": "why",
+   "start": 15.28,
+   "end": 15.7
+  },
+  {
+   "text": "this",
+   "start": 15.7,
+   "end": 16.14
+  },
+  {
+   "text": "agent",
+   "start": 16.14,
+   "end": 16.52
+  },
+  {
+   "text": "made",
+   "start": 16.52,
+   "end": 17.18
+  },
+  {
+   "text": "a",
+   "start": 17.18,
+   "end": 17.56
+  },
+  {
+   "text": "certain",
+   "start": 17.56,
+   "end": 17.84
+  },
+  {
+   "text": "call.",
+   "start": 17.84,
+   "end": 18.22
+  },
+  {
+   "text": "Or,",
+   "start": 18.34,
+   "end": 18.52
+  },
+  {
+   "text": "for",
+   "start": 18.62,
+   "end": 18.68
+  },
+  {
+   "text": "example,",
+   "start": 18.68,
+   "end": 18.92
+  },
+  {
+   "text": "steer",
+   "start": 19.08,
+   "end": 19.4
+  },
+  {
+   "text": "it",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "text": "into",
+   "start": 19.6,
+   "end": 19.9
+  },
+  {
+   "text": "a",
+   "start": 19.9,
+   "end": 20.04
+  },
+  {
+   "text": "better",
+   "start": 20.04,
+   "end": 20.22
+  },
+  {
+   "text": "direction.",
+   "start": 20.22,
+   "end": 20.74
+  },
+  {
+   "text": "So",
+   "start": 20.96,
+   "end": 21.14
+  },
+  {
+   "text": "the",
+   "start": 21.14,
+   "end": 21.26
+  },
+  {
+   "text": "question",
+   "start": 21.26,
+   "end": 21.48
+  },
+  {
+   "text": "is,",
+   "start": 21.48,
+   "end": 21.7
+  },
+  {
+   "text": "what",
+   "start": 21.8,
+   "end": 21.96
+  },
+  {
+   "text": "happens",
+   "start": 21.96,
+   "end": 22.36
+  },
+  {
+   "text": "when",
+   "start": 22.36,
+   "end": 22.8
+  },
+  {
+   "text": "you",
+   "start": 22.8,
+   "end": 22.94
+  },
+  {
+   "text": "put",
+   "start": 22.94,
+   "end": 23.14
+  },
+  {
+   "text": "those",
+   "start": 23.14,
+   "end": 23.42
+  },
+  {
+   "text": "agents",
+   "start": 23.42,
+   "end": 23.94
+  },
+  {
+   "text": "somewhere",
+   "start": 23.94,
+   "end": 24.72
+  },
+  {
+   "text": "in",
+   "start": 24.72,
+   "end": 24.98
+  },
+  {
+   "text": "the",
+   "start": 24.98,
+   "end": 25.1
+  },
+  {
+   "text": "cloud",
+   "start": 25.1,
+   "end": 25.38
+  },
+  {
+   "text": "on",
+   "start": 25.38,
+   "end": 25.66
+  },
+  {
+   "text": "a",
+   "start": 25.66,
+   "end": 25.76
+  },
+  {
+   "text": "shared",
+   "start": 25.76,
+   "end": 26.06
+  },
+  {
+   "text": "board?",
+   "start": 26.06,
+   "end": 26.44
+  },
+  {
+   "text": "I",
+   "start": 26.44,
+   "end": 26.86
+  },
+  {
+   "text": "think",
+   "start": 26.86,
+   "end": 27.02
+  },
+  {
+   "text": "that",
+   "start": 27.02,
+   "end": 27.22
+  },
+  {
+   "text": "the",
+   "start": 27.22,
+   "end": 27.46
+  },
+  {
+   "text": "future",
+   "start": 27.46,
+   "end": 27.8
+  },
+  {
+   "text": "of",
+   "start": 27.8,
+   "end": 28.08
+  },
+  {
+   "text": "agents",
+   "start": 28.08,
+   "end": 28.46
+  },
+  {
+   "text": "is",
+   "start": 28.46,
+   "end": 29.28
+  },
+  {
+   "text": "a",
+   "start": 29.28,
+   "end": 29.8
+  },
+  {
+   "text": "cloud",
+   "start": 29.8,
+   "end": 30.16
+  },
+  {
+   "text": "agent",
+   "start": 30.16,
+   "end": 30.6
+  },
+  {
+   "text": "where",
+   "start": 30.6,
+   "end": 31.28
+  },
+  {
+   "text": "you",
+   "start": 31.28,
+   "end": 31.46
+  },
+  {
+   "text": "have",
+   "start": 31.46,
+   "end": 31.68
+  },
+  {
+   "text": "a",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "text": "shared",
+   "start": 31.84,
+   "end": 32.1
+  },
+  {
+   "text": "board",
+   "start": 32.1,
+   "end": 32.46
+  },
+  {
+   "text": "with",
+   "start": 32.46,
+   "end": 32.88
+  },
+  {
+   "text": "your",
+   "start": 32.88,
+   "end": 33.04
+  },
+  {
+   "text": "team.",
+   "start": 33.04,
+   "end": 33.4
+  },
+  {
+   "text": "Where",
+   "start": 33.6,
+   "end": 33.84
+  },
+  {
+   "text": "each",
+   "start": 33.84,
+   "end": 34.38
+  },
+  {
+   "text": "one",
+   "start": 34.38,
+   "end": 34.88
+  },
+  {
+   "text": "of",
+   "start": 34.88,
+   "end": 35.02
+  },
+  {
+   "text": "your",
+   "start": 35.02,
+   "end": 35.14
+  },
+  {
+   "text": "team",
+   "start": 35.14,
+   "end": 35.36
+  },
+  {
+   "text": "members",
+   "start": 35.36,
+   "end": 35.72
+  },
+  {
+   "text": "can",
+   "start": 35.72,
+   "end": 36.0
+  },
+  {
+   "text": "jump",
+   "start": 36.0,
+   "end": 36.5
+  },
+  {
+   "text": "in",
+   "start": 36.5,
+   "end": 36.96
+  },
+  {
+   "text": "to",
+   "start": 36.96,
+   "end": 37.42
+  },
+  {
+   "text": "each",
+   "start": 37.42,
+   "end": 37.76
+  },
+  {
+   "text": "threat",
+   "start": 37.76,
+   "end": 38.12
+  },
+  {
+   "text": "and",
+   "start": 38.12,
+   "end": 38.92
+  },
+  {
+   "text": "see",
+   "start": 38.92,
+   "end": 39.36
+  },
+  {
+   "text": "what's",
+   "start": 39.36,
+   "end": 39.8
+  },
+  {
+   "text": "happening",
+   "start": 39.8,
+   "end": 40.2
+  },
+  {
+   "text": "and",
+   "start": 40.2,
+   "end": 40.5
+  },
+  {
+   "text": "steer",
+   "start": 40.5,
+   "end": 40.88
+  },
+  {
+   "text": "it",
+   "start": 40.88,
+   "end": 41.16
+  },
+  {
+   "text": "and",
+   "start": 41.16,
+   "end": 41.42
+  },
+  {
+   "text": "change",
+   "start": 41.42,
+   "end": 41.84
+  },
+  {
+   "text": "something.",
+   "start": 41.84,
+   "end": 42.28
+  },
+  {
+   "text": "And",
+   "start": 42.62,
+   "end": 42.9
+  },
+  {
+   "text": "it's",
+   "start": 42.9,
+   "end": 43.06
+  },
+  {
+   "text": "not",
+   "start": 43.06,
+   "end": 43.22
+  },
+  {
+   "text": "just",
+   "start": 43.22,
+   "end": 43.62
+  },
+  {
+   "text": "on",
+   "start": 43.62,
+   "end": 43.82
+  },
+  {
+   "text": "your",
+   "start": 43.82,
+   "end": 43.98
+  },
+  {
+   "text": "laptop",
+   "start": 43.98,
+   "end": 44.44
+  },
+  {
+   "text": "where",
+   "start": 44.44,
+   "end": 44.84
+  },
+  {
+   "text": "you're",
+   "start": 44.84,
+   "end": 45.02
+  },
+  {
+   "text": "working",
+   "start": 45.02,
+   "end": 45.3
+  },
+  {
+   "text": "alone.",
+   "start": 45.3,
+   "end": 45.62
+  },
+  {
+   "text": "Master",
+   "start": 45.76,
+   "end": 45.92
+  },
+  {
+   "text": "Factory",
+   "start": 45.92,
+   "end": 46.22
+  },
+  {
+   "text": "is",
+   "start": 46.22,
+   "end": 46.42
+  },
+  {
+   "text": "open",
+   "start": 46.42,
+   "end": 46.64
+  },
+  {
+   "text": "source.",
+   "start": 46.64,
+   "end": 46.92
+  }
+ ]
+}

@@ -6,8 +6,9 @@
 
 ```
 New video is in input/. Use the find-shorts skill: transcribe it and propose the best shorts.
-After I pick, use cut-short and edit-short to make them. Style: dark worlds (examples/agent),
-unless I say "light", which means the reference style (examples/streaming, reference/),
+After I pick, use cut-short and edit-short to make them. Style: bright ASCII, the house style
+(examples/close-the-lid, voice-note-bug, five-stages), unless I say "dark", which means dark worlds (examples/agent),
+or "light", which means the reference style (examples/streaming, reference/),
 or "pastel", which means the pastel worlds style (examples/token-pricing),
 or "cursor", which means the cursor style (examples/research-subagents).
 ```

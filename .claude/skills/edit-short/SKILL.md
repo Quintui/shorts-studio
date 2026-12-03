@@ -32,7 +32,7 @@ Then plan:
   - Put them on emotional/contrarian lines and on **clip seams**, because the layout cut hides the jump cut.
   - Each gets 1–2 **Emphasis** titles in ALL CAPS ("WRONG SHAPE", "FEELS DIFFERENT").
   - Keep each 2–5 s.
-- **Hook:** frames 0–60 must be visually busy and on-message. No slow fades in.
+- **Hook:** frames 0–60 must be visually busy and on-message, and they must show what the short is about: the subject on screen as the picture or the headline (the real product logo or UI plus the feature's name, e.g. the Claude Code mascot and "Code Mode"), so a viewer with the sound off knows the topic in the first second. Not as a small label or eyebrow above another headline. No slow fades in.
 - **Ending:** land the payoff line with the biggest type of the short, and hold ~0.8 s after speech.
 
 ## 2. Build

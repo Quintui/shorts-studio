@@ -27,8 +27,9 @@ Then read `work/transcript.md` end to end. Read the whole thing, not just a skim
 ## 2. What makes a good short here
 
 The best candidates:
-- **Stand alone.** No "as I showed earlier", no dangling "this" or "that app" without a visual to carry it.
-- **Open on a hook in the first 2 s:** a claim, a number, a contrarian take, a question, or a problem the viewer has ("most results take a while"). A strong line from later can be a **cold open**, with the build-up after it.
+- **Say what it's about first.** The viewer has never seen the long-form. Within the first ~5 s the short names its subject in his own words: the product, the feature or the question ("Claude Code has this new setting called Code Mode…"). A number or a claim about an unnamed "it" ("without it, it costs $1.38") isn't a hook. It's a fact about nothing. If a segment never names its subject, borrow the line that does from elsewhere (usually the video's intro) and put it first, then the hook. The best opening does both at once ("Claude Code has this new setting called Code Mode, and the number I keep seeing is 70% fewer tokens").
+- **Stand alone.** No "as I showed earlier". Every "it", "this" and "that" needs its subject named earlier in the short (or a visual on screen that carries it).
+- **Hook right after (or inside) that context line:** a claim, a number, a contrarian take, a question, or a problem the viewer has ("most results take a while"). A strong line from later can be a **cold open**, but only once the subject has been named.
 - **Have one idea and a payoff.** The last line should land (a takeaway, a reveal, a number).
 - **Run 25–45 s** (max ~60).
 - **Can be visualised.** Mechanisms, comparisons, numbers, before/after, lists and processes give the edit something to build. Pure opinion with nothing to draw makes a weaker short.
@@ -41,6 +42,7 @@ Rank by hook strength × standalone-ness × visual potential. Flag shorts that n
 
 For each candidate:
 - **Title.** The hook as a line of text.
+- **Context.** The line that tells a new viewer what the short is about, with its time. If it comes from another part of the video, say so.
 - **Length.**
 - **Why it works.** One line.
 - **A table of segments:** `In → Out` (mm:ss.ss of the source) plus the exact words.
